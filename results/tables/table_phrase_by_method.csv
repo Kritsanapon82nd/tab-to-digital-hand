@@ -1,0 +1,5 @@
+method,phrases,answered,unsure,missing,smooth,partly,unplayable,smooth_of_answered,smooth_%,smooth_or_partly,smooth_or_partly_%
+annotator,41,41,0,0,38,3,0,38 of 41,92.7,41 of 41,100.0
+v16.9,41,41,0,0,24,13,4,24 of 41,58.5,37 of 41,90.2
+B2,41,41,0,0,20,11,10,20 of 41,48.8,31 of 41,75.6
+no-realism,41,41,0,0,23,14,4,23 of 41,56.1,37 of 41,90.2

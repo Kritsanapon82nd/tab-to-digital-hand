@@ -1,0 +1,7 @@
+method,exact_%,exact_lo,exact_hi,within1_%,diff_v169_minus_method_pp,diff_lo,diff_hi,fingers_vs_v169,ik_failed_frames,phrase_smooth,youtube_exact_%
+v16.9,77.1,72.7,81.3,94.1,,,,-,0,24 of 41,61.5
+v16.8,76.1,71.7,80.4,94.2,1.0,-0.5,2.6,not separable,0,-,62.6
+no-realism,64.8,58.8,70.6,90.2,12.3,7.5,17.4,v16.9 closer to annotator,0,23 of 41,53.4
+no-tech,71.4,67.0,75.7,92.0,5.7,1.3,10.1,v16.9 closer to annotator,1,-,63.0
+B1,57.7,52.2,63.3,85.2,19.4,14.1,24.5,v16.9 closer to annotator,3,-,45.5
+B2,67.9,62.9,72.7,84.4,9.2,3.2,15.4,v16.9 closer to annotator,2,20 of 41,52.1

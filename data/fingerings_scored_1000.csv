@@ -1,0 +1,1001 @@
+excerpt_id,excerpt,song,note_idx,bar,string,fret,technique,is_tie,to_finger,annotator_finger,scored,v169,v168,norealism,notech,b1,b2
+blind,Blind Guardian - Majesty,Blind Guardian,1,52,3,6,,0,1,1,1,1,1,1,1,1,1
+blind,Blind Guardian - Majesty,Blind Guardian,2,52,3,8,,0,1,3,1,3,3,3,3,3,3
+blind,Blind Guardian - Majesty,Blind Guardian,3,52,3,9,,0,1,4,1,2,2,2,2,4,4
+blind,Blind Guardian - Majesty,Blind Guardian,4,52,3,11,,0,1,4,1,4,4,4,4,4,1
+blind,Blind Guardian - Majesty,Blind Guardian,5,52,4,7,,0,1,1,1,1,1,1,1,2,1
+blind,Blind Guardian - Majesty,Blind Guardian,6,52,3,8,,0,1,2,1,2,2,2,2,3,2
+blind,Blind Guardian - Majesty,Blind Guardian,7,52,3,9,,0,1,3,1,3,3,3,3,4,3
+blind,Blind Guardian - Majesty,Blind Guardian,8,52,3,8,,0,1,2,1,2,2,2,2,3,2
+blind,Blind Guardian - Majesty,Blind Guardian,9,53,4,9,,0,1,3,1,3,3,3,3,4,3
+blind,Blind Guardian - Majesty,Blind Guardian,10,53,3,8,,0,1,2,1,2,2,2,2,4,2
+blind,Blind Guardian - Majesty,Blind Guardian,11,53,3,9,,0,1,3,1,3,3,3,3,4,3
+blind,Blind Guardian - Majesty,Blind Guardian,12,53,2,7,,0,1,1,1,1,1,1,1,3,1
+blind,Blind Guardian - Majesty,Blind Guardian,13,53,2,9,H/P,0,1,3,1,3,3,3,2,4,3
+blind,Blind Guardian - Majesty,Blind Guardian,14,53,2,10,H/P,0,1,4,1,4,4,4,3,4,4
+blind,Blind Guardian - Majesty,Blind Guardian,15,53,2,9,H/P,0,1,3,1,3,3,3,2,4,3
+blind,Blind Guardian - Majesty,Blind Guardian,16,53,2,7,H/P,0,1,1,1,2,2,2,3,3,1
+blind,Blind Guardian - Majesty,Blind Guardian,17,53,2,5,H/P,0,1,1,1,1,1,1,1,1,1
+blind,Blind Guardian - Majesty,Blind Guardian,18,53,2,7,H/P,0,1,3,1,2,2,2,3,3,3
+blind,Blind Guardian - Majesty,Blind Guardian,19,53,2,5,H/P,0,1,1,1,1,1,1,1,1,1
+blind,Blind Guardian - Majesty,Blind Guardian,20,53,3,8,,0,1,4,1,4,4,4,4,4,4
+blind,Blind Guardian - Majesty,Blind Guardian,21,54,3,6,,0,1,1,1,2,2,2,2,1,2
+blind,Blind Guardian - Majesty,Blind Guardian,22,54,3,8,,0,1,3,1,1,1,4,1,3,4
+blind,Blind Guardian - Majesty,Blind Guardian,23,54,3,9,,0,1,4,1,2,2,2,2,4,1
+blind,Blind Guardian - Majesty,Blind Guardian,24,54,3,11,,0,1,4,1,4,4,4,4,4,3
+blind,Blind Guardian - Majesty,Blind Guardian,25,54,4,7,,0,1,1,1,1,1,1,1,2,1
+blind,Blind Guardian - Majesty,Blind Guardian,26,54,3,8,,0,1,2,1,2,2,2,2,3,2
+blind,Blind Guardian - Majesty,Blind Guardian,27,54,3,9,,0,1,3,1,3,3,3,3,4,3
+blind,Blind Guardian - Majesty,Blind Guardian,28,54,3,8,,0,1,2,1,2,2,2,2,3,2
+blind,Blind Guardian - Majesty,Blind Guardian,29,55,4,9,,0,1,3,1,3,3,3,3,4,3
+blind,Blind Guardian - Majesty,Blind Guardian,30,55,3,8,,0,1,2,1,2,2,2,2,4,2
+blind,Blind Guardian - Majesty,Blind Guardian,31,55,3,9,,0,1,3,1,3,3,3,3,4,3
+blind,Blind Guardian - Majesty,Blind Guardian,32,55,2,7,,0,1,1,1,1,1,1,1,3,1
+blind,Blind Guardian - Majesty,Blind Guardian,33,55,2,9,H/P,0,1,3,1,3,3,3,2,4,3
+blind,Blind Guardian - Majesty,Blind Guardian,34,55,2,10,H/P,0,1,4,1,4,4,4,3,4,4
+blind,Blind Guardian - Majesty,Blind Guardian,35,55,2,9,H/P,0,1,3,1,3,3,3,2,4,3
+blind,Blind Guardian - Majesty,Blind Guardian,36,55,2,7,H/P,0,1,1,1,2,2,2,3,3,1
+blind,Blind Guardian - Majesty,Blind Guardian,37,55,2,5,H/P,0,1,1,1,1,1,1,1,1,1
+blind,Blind Guardian - Majesty,Blind Guardian,38,55,2,7,H/P,0,1,3,1,2,2,2,3,3,3
+blind,Blind Guardian - Majesty,Blind Guardian,39,55,2,5,H/P,0,1,1,1,1,1,1,1,1,1
+blind,Blind Guardian - Majesty,Blind Guardian,40,55,3,8,,0,1,4,1,4,4,4,4,4,4
+blind,Blind Guardian - Majesty,Blind Guardian,41,56,3,6,,0,1,1,1,2,2,2,2,1,2
+blind,Blind Guardian - Majesty,Blind Guardian,42,56,3,8,,0,1,3,1,1,1,4,1,3,4
+blind,Blind Guardian - Majesty,Blind Guardian,43,56,3,9,,0,1,4,1,2,2,2,2,4,1
+blind,Blind Guardian - Majesty,Blind Guardian,44,56,3,11,,0,1,4,1,4,4,4,4,4,3
+blind,Blind Guardian - Majesty,Blind Guardian,45,56,4,7,,0,1,1,1,1,1,1,1,2,1
+blind,Blind Guardian - Majesty,Blind Guardian,46,56,3,8,,0,1,2,1,2,2,2,2,3,2
+blind,Blind Guardian - Majesty,Blind Guardian,47,56,3,9,,0,1,3,1,3,3,3,3,4,3
+blind,Blind Guardian - Majesty,Blind Guardian,48,56,3,8,,0,1,2,1,2,2,2,2,3,2
+blind,Blind Guardian - Majesty,Blind Guardian,49,57,4,9,,0,1,3,1,3,3,3,3,4,3
+blind,Blind Guardian - Majesty,Blind Guardian,50,57,3,8,,0,1,2,1,2,2,2,2,4,2
+blind,Blind Guardian - Majesty,Blind Guardian,51,57,3,9,,0,1,3,1,3,3,3,3,4,3
+blind,Blind Guardian - Majesty,Blind Guardian,52,57,2,7,,0,1,1,1,1,1,1,1,3,1
+blind,Blind Guardian - Majesty,Blind Guardian,53,57,2,9,H/P,0,1,3,1,3,3,3,2,4,3
+blind,Blind Guardian - Majesty,Blind Guardian,54,57,2,10,H/P,0,1,4,1,4,4,4,3,4,4
+blind,Blind Guardian - Majesty,Blind Guardian,55,57,2,9,H/P,0,1,3,1,3,3,3,2,4,3
+blind,Blind Guardian - Majesty,Blind Guardian,56,57,2,7,H/P,0,1,1,1,2,2,2,3,3,1
+blind,Blind Guardian - Majesty,Blind Guardian,57,57,2,5,H/P,0,1,1,1,1,1,1,1,1,1
+blind,Blind Guardian - Majesty,Blind Guardian,58,57,2,7,H/P,0,1,3,1,2,2,2,3,3,3
+blind,Blind Guardian - Majesty,Blind Guardian,59,57,2,5,H/P,0,1,1,1,1,1,1,1,1,1
+blind,Blind Guardian - Majesty,Blind Guardian,60,57,3,8,,0,1,4,1,4,4,4,4,4,4
+blind,Blind Guardian - Majesty,Blind Guardian,61,58,3,6,,0,1,1,1,2,2,2,2,1,2
+blind,Blind Guardian - Majesty,Blind Guardian,62,58,3,8,,0,1,3,1,1,1,4,1,3,4
+blind,Blind Guardian - Majesty,Blind Guardian,63,58,3,9,,0,1,4,1,2,2,2,2,4,1
+blind,Blind Guardian - Majesty,Blind Guardian,64,58,3,11,,0,1,4,1,4,4,4,4,4,3
+blind,Blind Guardian - Majesty,Blind Guardian,65,58,4,7,,0,1,1,1,1,1,1,1,2,1
+blind,Blind Guardian - Majesty,Blind Guardian,66,58,3,8,,0,1,2,1,2,2,2,2,3,2
+blind,Blind Guardian - Majesty,Blind Guardian,67,58,3,9,,0,1,3,1,3,3,3,3,4,3
+blind,Blind Guardian - Majesty,Blind Guardian,68,58,3,8,,0,1,2,1,2,2,2,2,3,2
+blind,Blind Guardian - Majesty,Blind Guardian,69,59,4,9,,0,1,3,1,3,3,3,3,3,3
+blind,Blind Guardian - Majesty,Blind Guardian,70,59,3,8,,0,1,2,1,2,2,2,2,2,2
+blind,Blind Guardian - Majesty,Blind Guardian,71,59,3,9,,0,1,3,1,3,3,3,3,3,3
+blind,Blind Guardian - Majesty,Blind Guardian,72,59,2,7,,0,1,1,1,1,1,1,1,1,1
+blind,Blind Guardian - Majesty,Blind Guardian,73,59,4,9,,0,1,3,1,3,3,3,3,3,3
+hoots,Gloryhammer - Hootsforce,Gloryhammer,1,58,4,12,,0,1,2,1,2,2,2,2,2,1
+hoots,Gloryhammer - Hootsforce,Gloryhammer,2,58,3,11,,0,1,1,1,1,1,1,1,1,1
+hoots,Gloryhammer - Hootsforce,Gloryhammer,3,58,2,12,,0,1,2,1,2,2,2,2,2,2
+hoots,Gloryhammer - Hootsforce,Gloryhammer,4,58,2,15,,0,1,3,1,3,3,4,3,4,1
+hoots,Gloryhammer - Hootsforce,Gloryhammer,5,58,1,12,H/P,0,1,1,1,1,1,1,1,2,1
+hoots,Gloryhammer - Hootsforce,Gloryhammer,6,58,1,14,,0,1,3,1,3,3,3,3,4,3
+hoots,Gloryhammer - Hootsforce,Gloryhammer,7,58,1,12,,0,1,1,1,1,1,1,1,2,1
+hoots,Gloryhammer - Hootsforce,Gloryhammer,8,58,2,15,,0,1,3,1,4,4,4,4,4,4
+hoots,Gloryhammer - Hootsforce,Gloryhammer,9,58,2,14,,0,1,2,1,3,3,3,3,4,3
+hoots,Gloryhammer - Hootsforce,Gloryhammer,10,59,3,12,,0,1,1,1,1,1,1,1,1,1
+hoots,Gloryhammer - Hootsforce,Gloryhammer,11,59,2,15,,0,1,3,1,3,3,3,2,4,4
+hoots,Gloryhammer - Hootsforce,Gloryhammer,12,59,1,15,bend,0,1,3,1,3,3,3,2,4,4
+hoots,Gloryhammer - Hootsforce,Gloryhammer,14,59,2,17,,0,1,3,1,4,4,4,3,4,1
+hoots,Gloryhammer - Hootsforce,Gloryhammer,15,59,1,14,,0,1,1,1,2,2,2,1,3,1
+hoots,Gloryhammer - Hootsforce,Gloryhammer,16,59,1,15,,0,1,2,1,1,1,1,2,4,2
+hoots,Gloryhammer - Hootsforce,Gloryhammer,17,59,1,17,,0,1,3,1,2,2,2,1,4,4
+hoots,Gloryhammer - Hootsforce,Gloryhammer,18,60,1,19,vib,0,1,3,1,4,4,4,3,3,1
+hoots,Gloryhammer - Hootsforce,Gloryhammer,19,60,1,17,,0,1,1,1,1,1,2,1,1,1
+hoots,Gloryhammer - Hootsforce,Gloryhammer,20,60,1,19,,0,1,3,1,3,3,4,3,3,3
+hoots,Gloryhammer - Hootsforce,Gloryhammer,21,60,1,19,"bend,vib",0,1,3,1,3,3,3,3,3,3
+hoots,Gloryhammer - Hootsforce,Gloryhammer,22,60,1,19,,0,1,3,1,3,3,3,3,3,3
+hoots,Gloryhammer - Hootsforce,Gloryhammer,23,60,1,17,,0,1,1,1,1,1,2,1,1,1
+hoots,Gloryhammer - Hootsforce,Gloryhammer,24,60,1,19,,0,1,3,1,4,4,4,3,3,3
+hoots,Gloryhammer - Hootsforce,Gloryhammer,25,60,1,17,,0,1,1,1,2,2,2,1,1,1
+hoots,Gloryhammer - Hootsforce,Gloryhammer,26,61,1,15,,0,1,1,1,1,1,1,1,1,1
+hoots,Gloryhammer - Hootsforce,Gloryhammer,27,61,2,15,,0,1,1,1,1,1,1,1,1,1
+hoots,Gloryhammer - Hootsforce,Gloryhammer,28,61,2,17,,0,1,3,1,3,3,3,3,3,3
+hoots,Gloryhammer - Hootsforce,Gloryhammer,29,61,3,17,,0,1,3,1,3,3,3,3,3,3
+hoots,Gloryhammer - Hootsforce,Gloryhammer,30,61,3,16,,0,1,2,1,2,2,2,2,2,2
+hoots,Gloryhammer - Hootsforce,Gloryhammer,31,62,3,17,,0,1,3,1,3,3,3,3,4,3
+hoots,Gloryhammer - Hootsforce,Gloryhammer,32,62,3,16,,0,1,2,1,2,2,2,2,4,2
+hoots,Gloryhammer - Hootsforce,Gloryhammer,33,62,3,16,,0,1,2,1,2,2,2,2,4,2
+hoots,Gloryhammer - Hootsforce,Gloryhammer,34,62,3,14,,0,1,1,1,1,1,3,1,4,1
+hoots,Gloryhammer - Hootsforce,Gloryhammer,35,62,3,14,,0,1,1,1,1,1,3,1,4,1
+hoots,Gloryhammer - Hootsforce,Gloryhammer,36,62,3,12,,0,1,1,1,3,3,1,3,3,1
+hoots,Gloryhammer - Hootsforce,Gloryhammer,37,62,3,12,,0,1,1,1,3,3,1,3,3,1
+hoots,Gloryhammer - Hootsforce,Gloryhammer,38,62,2,10,,0,1,1,1,1,1,2,1,1,1
+hoots,Gloryhammer - Hootsforce,Gloryhammer,39,63,2,10,,0,1,1,1,1,1,2,1,2,1
+hoots,Gloryhammer - Hootsforce,Gloryhammer,40,63,3,12,,0,1,3,1,3,3,4,3,4,3
+hoots,Gloryhammer - Hootsforce,Gloryhammer,41,63,3,10,,0,1,1,1,1,1,2,1,2,1
+hoots,Gloryhammer - Hootsforce,Gloryhammer,42,63,3,10,vib,0,1,1,1,1,1,2,1,2,1
+hoots,Gloryhammer - Hootsforce,Gloryhammer,43,63,3,10,,0,1,1,1,1,1,2,1,2,1
+hoots,Gloryhammer - Hootsforce,Gloryhammer,44,63,3,12,,0,1,3,1,4,4,4,3,4,3
+hoots,Gloryhammer - Hootsforce,Gloryhammer,45,63,3,9,,0,1,1,1,2,2,2,3,1,1
+hoots,Gloryhammer - Hootsforce,Gloryhammer,46,64,3,7,,0,1,1,1,1,1,1,1,1,1
+hoots,Gloryhammer - Hootsforce,Gloryhammer,49,64,2,12,,0,1,3,1,3,3,3,3,4,1
+hoots,Gloryhammer - Hootsforce,Gloryhammer,50,65,2,10,,0,1,1,1,1,1,1,1,2,1
+hoots,Gloryhammer - Hootsforce,Gloryhammer,51,65,1,12,,0,1,3,1,3,3,3,3,4,3
+hoots,Gloryhammer - Hootsforce,Gloryhammer,52,65,1,13,,0,1,4,1,3,3,4,3,4,4
+hoots,Gloryhammer - Hootsforce,Gloryhammer,53,65,1,12,,0,1,3,1,3,3,3,3,4,3
+hoots,Gloryhammer - Hootsforce,Gloryhammer,54,65,1,10,,0,1,1,1,1,1,1,1,2,1
+hoots,Gloryhammer - Hootsforce,Gloryhammer,55,65,2,13,,0,1,4,1,4,4,4,4,4,4
+hoots,Gloryhammer - Hootsforce,Gloryhammer,56,65,2,12,,0,1,3,1,3,3,3,3,4,3
+hoots,Gloryhammer - Hootsforce,Gloryhammer,57,65,2,10,,0,1,1,1,1,1,1,1,2,1
+hoots,Gloryhammer - Hootsforce,Gloryhammer,58,65,3,13,,0,1,4,1,4,4,4,4,4,4
+hoots,Gloryhammer - Hootsforce,Gloryhammer,59,65,2,10,,0,1,1,1,1,1,1,1,2,1
+hoots,Gloryhammer - Hootsforce,Gloryhammer,60,65,2,12,,0,1,3,1,3,3,3,3,4,3
+hoots,Gloryhammer - Hootsforce,Gloryhammer,61,65,2,10,,0,1,1,1,1,2,1,1,2,1
+hoots,Gloryhammer - Hootsforce,Gloryhammer,62,65,2,9,,0,1,1,1,1,1,1,1,1,1
+hoots,Gloryhammer - Hootsforce,Gloryhammer,63,65,3,10,,0,1,2,1,2,2,2,2,2,2
+hoots,Gloryhammer - Hootsforce,Gloryhammer,64,65,3,9,,0,1,1,1,1,1,1,1,1,1
+hoots,Gloryhammer - Hootsforce,Gloryhammer,65,65,4,12,,0,1,3,1,4,4,4,4,4,4
+hoots,Gloryhammer - Hootsforce,Gloryhammer,66,65,4,10,,0,1,1,1,2,2,2,2,2,2
+hoots,Gloryhammer - Hootsforce,Gloryhammer,67,66,4,12,,0,1,1,1,4,4,4,4,1,4
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,1,76,3,16,vib,0,1,1,1,1,1,2,1,1,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,2,76,4,16,,0,1,1,1,1,1,2,1,1,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,3,76,3,16,,0,1,1,1,1,1,2,1,1,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,4,76,4,16,,0,1,1,1,1,1,2,1,1,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,5,76,3,18,,0,1,3,1,2,3,4,2,3,3
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,6,76,3,19,,0,1,3,1,4,3,4,3,4,4
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,7,77,2,17,bend,0,1,2,1,3,3,3,1,1,2
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,8,77,3,19,,0,1,3,1,2,3,4,3,3,4
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,9,77,3,19,bend,0,1,3,1,3,3,3,3,3,4
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,11,77,3,18,,0,1,2,1,2,2,2,2,2,3
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,12,78,3,19,vib,0,1,3,1,3,3,3,3,3,4
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,13,78,1,19,vib,0,1,3,1,3,3,3,3,3,4
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,14,78,1,17,,0,1,1,1,1,1,1,1,1,2
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,15,78,1,19,,0,1,3,1,3,3,3,3,3,4
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,16,79,1,21,slide,0,1,3,1,3,3,4,4,4,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,17,79,1,19,,0,1,3,1,3,3,4,2,4,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,18,79,1,17,,0,1,1,1,3,1,3,3,4,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,19,79,1,15,,0,1,1,1,1,1,1,1,2,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,20,79,1,17,,0,1,3,1,3,2,3,3,4,3
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,21,79,1,19,slide,0,1,3,1,3,3,4,4,4,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,22,79,1,17,,0,1,3,1,3,3,4,3,4,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,23,79,1,15,,0,1,1,1,2,2,2,2,2,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,24,79,1,14,,0,1,1,1,1,1,1,1,1,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,25,79,1,15,,0,1,2,1,2,2,2,2,2,2
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,26,79,1,17,,0,1,4,1,3,3,4,3,4,4
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,27,79,1,15,,0,1,2,1,2,2,2,2,2,2
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,28,79,1,14,,0,1,1,1,1,1,1,1,1,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,29,79,2,17,,0,1,4,1,4,4,4,4,4,4
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,30,79,2,15,,0,1,2,1,2,2,2,2,2,2
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,31,79,2,14,,0,1,1,1,1,1,1,1,1,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,32,80,1,19,H/P,0,1,4,1,4,4,4,4,4,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,33,80,1,14,,0,1,1,1,1,1,1,1,1,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,34,80,2,15,,0,1,2,1,2,2,2,2,2,2
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,35,80,1,14,,0,1,1,1,1,1,1,1,1,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,36,80,1,19,H/P,0,1,4,1,4,4,4,4,4,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,37,80,1,14,,0,1,1,1,1,1,1,1,1,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,38,80,2,15,,0,1,2,1,2,2,2,2,2,2
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,39,80,3,16,,0,1,3,1,3,3,3,3,3,3
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,40,80,4,16,,0,1,3,1,3,3,3,3,3,3
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,41,80,3,16,,0,1,3,1,3,3,3,3,3,3
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,42,80,2,15,,0,1,2,1,2,2,2,2,2,2
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,43,80,1,14,,0,1,1,1,1,1,1,1,1,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,44,80,1,19,H/P,0,1,4,1,4,4,4,4,4,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,45,80,1,14,,0,1,1,1,1,1,1,1,1,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,46,80,2,15,,0,1,2,1,2,2,2,2,2,2
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,47,80,1,14,,0,1,1,1,1,1,1,1,1,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,48,81,1,17,H/P,0,1,3,1,3,3,3,3,3,4
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,49,81,1,15,,0,1,1,1,1,1,1,1,1,2
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,50,81,2,15,,0,1,1,1,1,1,1,1,1,2
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,51,81,1,15,,0,1,1,1,1,1,1,1,1,2
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,52,81,1,19,H/P,0,1,4,1,4,4,4,4,4,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,53,81,1,15,,0,1,1,1,1,1,1,1,1,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,54,81,2,15,,0,1,1,1,1,1,1,1,1,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,55,81,1,15,,0,1,1,1,1,1,1,1,1,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,56,81,1,19,H/P,0,1,3,1,3,3,3,3,4,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,57,81,1,17,,0,1,1,1,1,1,1,1,3,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,58,81,2,17,,0,1,1,1,1,1,1,1,3,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,59,81,1,17,,0,1,1,1,1,1,1,1,3,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,60,81,1,21,H/P,0,1,4,1,4,4,4,4,4,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,61,81,1,17,,0,1,1,1,1,1,1,1,3,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,62,81,2,17,,0,1,1,1,1,1,1,1,3,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,63,81,1,17,,0,1,1,1,1,1,1,1,3,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,64,82,1,22,bend,0,1,3,1,3,3,3,4,4,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,65,82,1,22,,0,1,3,1,3,3,3,4,4,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,66,82,1,21,,0,1,2,1,2,2,2,3,3,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,67,82,1,19,vib,0,1,1,1,1,1,1,1,1,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,68,82,1,19,,0,1,1,1,1,1,1,1,1,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,69,82,1,21,,0,1,3,1,3,3,3,3,3,3
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,70,83,1,22,,0,1,4,1,4,4,4,4,4,4
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,71,83,1,19,slide,0,1,1,1,1,1,1,1,4,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,72,83,1,17,,0,1,1,1,1,1,1,1,4,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,73,83,1,19,,0,1,3,1,1,3,1,3,4,3
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,74,83,1,21,slide,0,1,3,1,3,3,3,4,4,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,75,83,1,17,,0,1,3,1,3,3,3,1,4,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,76,83,1,15,,0,1,1,1,1,1,1,1,2,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,77,83,1,17,,0,1,3,1,2,2,2,1,4,3
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,78,83,1,19,,0,1,3,1,4,4,4,3,4,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,79,83,1,17,,0,1,1,1,2,2,2,1,4,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,80,83,1,15,,0,1,1,1,1,1,1,2,2,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,81,83,1,14,,0,1,1,1,1,1,1,1,1,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,82,83,2,17,,0,1,3,1,4,4,4,4,4,4
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,83,83,2,15,,0,1,1,1,2,2,2,2,2,2
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,84,83,2,17,,0,1,3,1,3,3,4,3,4,4
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,85,83,2,15,,0,1,1,1,2,2,2,2,2,2
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,86,83,2,14,,0,1,1,1,1,1,1,1,1,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,87,84,2,15,vib,0,1,2,1,2,2,2,2,2,2
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,88,84,3,14,,0,1,1,1,1,1,1,1,1,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,89,84,2,15,,0,1,2,1,2,2,2,2,2,2
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,90,84,2,17,,0,1,3,1,4,4,4,1,4,4
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,91,84,2,18,,0,1,3,1,1,1,1,2,4,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,92,84,2,20,,0,1,3,1,3,3,3,3,4,3
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,93,85,2,20,bend,0,1,3,1,3,3,3,3,4,3
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,94,85,2,18,,0,1,1,1,1,3,1,2,2,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,95,85,2,18,bend,0,1,1,1,3,3,3,2,2,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,96,85,2,18,,0,1,1,1,3,3,3,2,2,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,97,85,2,17,,0,1,1,1,2,2,2,1,1,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,98,86,2,18,vib,0,1,2,1,3,3,3,2,1,2
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,99,86,1,22,vib,0,1,4,1,3,3,3,3,4,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,101,87,1,22,bend,0,1,3,1,3,3,3,3,4,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,102,87,1,22,,0,1,3,1,3,3,3,3,4,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,103,87,1,18,,0,1,1,1,3,3,4,3,2,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,104,87,1,17,vib,0,1,1,1,2,2,4,2,1,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,106,88,3,14,,0,1,1,1,1,1,1,1,1,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,107,88,2,15,,0,1,2,1,2,2,2,2,2,2
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,108,88,3,14,,0,1,1,1,1,1,1,1,1,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,109,88,2,17,,0,1,3,1,4,4,4,4,4,4
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,110,88,2,18,,0,1,4,1,1,1,1,2,4,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,111,89,2,20,bend,0,1,3,1,3,3,3,3,4,3
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,112,89,2,18,,0,1,1,1,1,3,1,2,2,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,113,89,2,18,bend,0,1,1,1,3,3,3,2,2,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,115,89,2,17,,0,1,1,1,2,2,2,1,1,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,116,90,2,18,vib,0,1,2,1,3,3,3,2,4,2
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,118,90,2,15,,0,1,1,1,1,1,1,1,1,1
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,119,90,2,18,,0,1,4,1,4,4,4,4,4,4
+hammer,HammerFall - Let The Hammer Fall (bars 76-91),HammerFall,120,91,1,15,,0,1,3,1,1,1,1,1,1,1
+canon,Pachelbel - Canon in D,Pachelbel,1,33,2,19,vib,0,1,3,1,1,3,4,1,1,1
+canon,Pachelbel - Canon in D,Pachelbel,2,34,2,17,slide,0,1,1,1,3,1,3,3,1,1
+canon,Pachelbel - Canon in D,Pachelbel,3,35,2,15,vib,0,1,3,1,1,3,1,1,1,1
+canon,Pachelbel - Canon in D,Pachelbel,4,35,2,15,bend,0,1,3,1,3,3,3,1,1,1
+canon,Pachelbel - Canon in D,Pachelbel,5,36,2,14,vib,0,1,2,1,2,2,2,3,3,1
+canon,Pachelbel - Canon in D,Pachelbel,6,36,3,14,,0,1,2,1,2,2,2,3,3,1
+canon,Pachelbel - Canon in D,Pachelbel,7,36,4,12,,0,1,1,1,1,1,1,1,1,1
+canon,Pachelbel - Canon in D,Pachelbel,8,36,4,12,,0,1,1,1,1,1,1,1,1,1
+canon,Pachelbel - Canon in D,Pachelbel,9,37,3,16,"slide,vib",0,1,3,1,4,4,4,3,4,1
+canon,Pachelbel - Canon in D,Pachelbel,11,37,3,14,,0,1,1,1,2,2,2,3,3,1
+canon,Pachelbel - Canon in D,Pachelbel,12,37,3,12,,0,1,1,1,1,1,1,1,1,1
+canon,Pachelbel - Canon in D,Pachelbel,13,38,3,14,,0,1,3,1,3,3,3,3,4,3
+canon,Pachelbel - Canon in D,Pachelbel,14,38,2,15,,0,1,4,1,4,4,4,4,4,4
+canon,Pachelbel - Canon in D,Pachelbel,15,38,3,11,vib,0,1,1,1,1,1,1,1,1,1
+canon,Pachelbel - Canon in D,Pachelbel,16,39,3,16,"slide,vib",0,1,3,1,4,4,4,3,4,1
+canon,Pachelbel - Canon in D,Pachelbel,17,39,3,16,,0,1,3,1,4,4,4,3,4,1
+canon,Pachelbel - Canon in D,Pachelbel,18,39,3,14,,0,1,1,1,2,2,2,3,3,1
+canon,Pachelbel - Canon in D,Pachelbel,19,39,3,12,,0,1,1,1,1,1,1,1,1,1
+canon,Pachelbel - Canon in D,Pachelbel,20,40,2,14,bend,0,1,3,1,3,3,3,3,1,3
+canon,Pachelbel - Canon in D,Pachelbel,21,40,2,15,slide,0,1,3,1,4,3,4,2,2,4
+canon,Pachelbel - Canon in D,Pachelbel,22,40,2,17,,0,1,3,1,4,3,4,4,4,1
+canon,Pachelbel - Canon in D,Pachelbel,23,41,1,14,vib,0,1,1,1,1,3,1,1,1,1
+canon,Pachelbel - Canon in D,Pachelbel,24,41,1,14,bend,0,1,1,1,3,3,3,1,1,1
+canon,Pachelbel - Canon in D,Pachelbel,25,42,2,17,vib,0,1,3,1,3,2,4,3,1,4
+canon,Pachelbel - Canon in D,Pachelbel,26,43,2,15,vib,0,1,2,1,1,3,2,2,1,2
+canon,Pachelbel - Canon in D,Pachelbel,27,43,2,15,bend,0,1,2,1,3,3,3,2,1,2
+canon,Pachelbel - Canon in D,Pachelbel,28,44,2,14,,0,1,1,1,2,2,2,1,1,1
+canon,Pachelbel - Canon in D,Pachelbel,29,44,1,14,,0,1,2,1,2,2,2,1,1,1
+canon,Pachelbel - Canon in D,Pachelbel,30,44,1,17,vib,0,1,4,1,3,3,2,3,4,4
+canon,Pachelbel - Canon in D,Pachelbel,31,45,1,19,vib,0,1,3,1,4,4,4,4,4,1
+canon,Pachelbel - Canon in D,Pachelbel,32,45,1,17,,0,1,1,1,2,2,2,3,3,1
+canon,Pachelbel - Canon in D,Pachelbel,33,45,1,15,,0,1,1,1,1,1,1,1,1,1
+canon,Pachelbel - Canon in D,Pachelbel,34,45,1,17,bend,0,1,3,1,3,3,3,3,3,3
+canon,Pachelbel - Canon in D,Pachelbel,35,46,1,17,vib,0,1,3,1,3,3,3,3,4,3
+canon,Pachelbel - Canon in D,Pachelbel,36,46,1,15,,0,1,1,1,2,2,2,2,2,1
+canon,Pachelbel - Canon in D,Pachelbel,37,46,1,14,,0,1,1,1,1,1,1,1,1,1
+canon,Pachelbel - Canon in D,Pachelbel,38,46,1,17,,0,1,1,1,3,3,3,1,4,4
+canon,Pachelbel - Canon in D,Pachelbel,39,47,1,19,vib,0,1,3,1,4,4,4,3,4,1
+canon,Pachelbel - Canon in D,Pachelbel,40,47,1,17,,0,1,1,1,2,2,2,1,3,1
+canon,Pachelbel - Canon in D,Pachelbel,41,47,1,15,,0,1,1,1,1,1,1,1,1,1
+canon,Pachelbel - Canon in D,Pachelbel,42,47,1,19,,0,1,3,1,3,3,4,3,4,1
+canon,Pachelbel - Canon in D,Pachelbel,43,48,1,19,"bend,vib",0,1,3,1,3,3,3,3,1,1
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,4,27,1,15,bend,0,1,3,1,3,3,3,3,1,3
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,5,28,1,17,,0,1,4,1,4,4,4,3,4,1
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,6,28,1,15,H/P,0,1,2,1,2,2,2,1,3,1
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,7,28,1,17,H/P,0,1,4,1,4,4,4,3,4,3
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,8,28,1,15,,0,1,2,1,2,2,2,1,3,1
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,9,28,1,13,,0,1,1,1,1,1,1,2,1,1
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,10,28,1,15,H/P,0,1,3,1,3,3,3,3,3,3
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,11,28,1,13,H/P,0,1,1,1,1,1,1,2,1,1
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,12,28,1,15,H/P,0,1,3,1,3,3,3,3,3,3
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,13,28,1,13,,0,1,1,1,1,1,1,2,1,1
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,14,29,1,12,,0,1,1,1,2,2,3,1,3,1
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,15,29,1,13,H/P,0,1,2,1,3,3,4,2,4,2
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,16,29,1,12,H/P,0,1,1,1,2,2,3,1,3,1
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,17,29,1,13,H/P,0,1,2,1,3,3,4,2,4,2
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,18,29,1,12,,0,1,1,1,2,2,3,3,3,1
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,19,29,1,10,,0,1,1,1,1,1,1,1,1,1
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,20,29,1,12,H/P,0,1,3,1,3,3,3,3,3,3
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,21,29,1,10,H/P,0,1,1,1,1,1,1,1,1,1
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,22,29,1,12,H/P,0,1,3,1,3,3,3,3,3,3
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,23,29,1,10,,0,1,1,1,1,1,1,1,1,1
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,24,30,1,12,slide,0,1,3,1,3,3,3,3,1,3
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,25,31,3,10,,0,1,3,1,1,1,4,1,4,1
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,26,31,3,9,bend,0,1,3,1,3,3,3,3,3,1
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,27,31,4,7,,0,1,1,1,1,1,1,1,1,1
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,28,31,4,10,,0,1,4,1,1,1,4,1,4,4
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,29,32,4,12,,0,1,3,1,3,3,4,3,1,1
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,30,32,4,12,,0,1,3,1,3,3,4,3,1,1
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,31,32,4,12,,0,1,3,1,3,3,4,3,1,1
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,32,32,4,12,,0,1,3,1,3,3,4,3,1,1
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,33,32,4,12,,0,1,3,1,3,3,4,3,1,1
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,34,32,4,12,,0,1,3,1,3,3,4,3,1,1
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,35,32,4,12,,0,1,3,1,3,3,4,3,1,1
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,36,32,4,12,,0,1,3,1,3,3,4,3,1,1
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,37,32,4,12,,0,1,3,1,3,3,4,3,1,1
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,38,32,4,12,,0,1,3,1,3,3,4,3,1,1
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,39,33,3,10,,0,1,4,1,1,1,2,1,4,1
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,40,33,3,9,,0,1,3,1,3,3,3,3,3,1
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,41,33,4,7,,0,1,1,1,1,1,1,1,1,1
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,42,33,4,10,,0,1,4,1,1,1,4,1,4,4
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,43,34,4,12,,0,1,3,1,3,3,4,3,1,1
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,44,34,4,12,,0,1,3,1,3,3,4,3,1,1
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,45,34,4,12,,0,1,3,1,3,3,4,3,1,1
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,46,34,4,12,,0,1,3,1,3,3,4,3,1,1
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,47,34,4,12,,0,1,3,1,3,3,4,3,1,1
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,48,34,4,12,,0,1,3,1,3,3,4,3,1,1
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,49,34,4,12,,0,1,3,1,3,3,4,3,1,1
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,50,34,4,12,,0,1,3,1,3,3,4,3,1,1
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,51,34,4,12,,0,1,3,1,3,3,4,3,1,1
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,52,34,4,12,,0,1,3,1,3,3,4,3,1,1
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,53,35,3,10,,0,1,2,1,2,1,2,2,2,1
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,54,35,3,9,,0,1,1,1,1,1,1,1,1,1
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,55,35,3,12,,0,1,4,1,4,4,4,4,4,4
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,56,35,3,9,,0,1,1,1,1,1,1,1,1,1
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,57,36,3,10,,0,1,2,1,1,1,1,2,1,2
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,58,36,3,10,,0,1,2,1,1,1,1,2,1,2
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,59,36,3,10,,0,1,2,1,1,1,1,2,1,2
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,60,36,3,10,,0,1,2,1,1,1,1,2,1,2
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,61,36,3,10,,0,1,2,1,1,1,1,2,1,2
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,62,36,3,10,,0,1,2,1,1,1,1,2,1,2
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,63,36,3,10,,0,1,2,1,1,1,1,2,1,2
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,64,36,3,10,,0,1,2,1,1,1,1,2,1,2
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,65,36,3,10,,0,1,2,1,1,1,1,2,1,2
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,66,36,3,10,,0,1,2,1,1,1,1,2,1,2
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,67,37,3,10,,0,1,2,1,1,1,1,2,1,2
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,68,37,3,10,,0,1,2,1,1,1,1,2,1,2
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,69,37,3,10,,0,1,2,1,1,1,1,2,1,2
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,70,37,3,10,,0,1,2,1,1,1,1,2,1,2
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,71,37,3,10,,0,1,2,1,1,1,1,2,1,2
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,72,37,3,12,,0,1,4,1,2,2,2,1,3,4
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,73,37,3,14,,0,1,4,1,4,4,4,3,4,1
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,74,38,3,12,,0,1,2,1,3,3,3,1,1,1
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,75,38,3,12,,0,1,2,1,3,3,3,1,1,1
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,76,38,3,12,,0,1,2,1,3,3,3,1,1,1
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,77,38,3,12,,0,1,2,1,3,3,3,1,1,1
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,78,38,3,12,,0,1,2,1,3,3,3,1,1,1
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,79,38,3,12,,0,1,2,1,3,3,3,1,1,1
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,80,38,3,12,,0,1,2,1,3,3,3,1,1,1
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,81,38,3,12,,0,1,2,1,3,3,3,1,1,1
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,82,38,3,12,,0,1,2,1,3,3,3,1,1,1
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,83,38,3,12,,0,1,2,1,3,3,3,1,1,1
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,84,39,3,10,,0,1,3,1,1,1,1,1,4,1
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,85,39,3,9,,0,1,2,1,3,3,3,3,3,1
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,86,39,4,7,,0,1,1,1,1,1,1,1,1,1
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,87,39,4,10,,0,1,4,1,1,1,4,1,4,4
+pw1,Powerwolf - Fire And Forgive (bars 26-41),Powerwolf,88,40,4,12,,0,1,3,1,3,3,4,3,1,1
+pw2,Powerwolf - Fire And Forgive (bars 170-185),Powerwolf,1,170,2,10,"slide,vib",0,1,1,1,1,1,1,1,1,1
+pw2,Powerwolf - Fire And Forgive (bars 170-185),Powerwolf,2,170,2,13,,0,1,4,1,3,3,4,3,4,4
+pw2,Powerwolf - Fire And Forgive (bars 170-185),Powerwolf,3,171,1,13,,0,1,4,1,3,3,4,3,4,4
+pw2,Powerwolf - Fire And Forgive (bars 170-185),Powerwolf,4,171,1,12,,0,1,3,1,2,2,3,2,3,3
+pw2,Powerwolf - Fire And Forgive (bars 170-185),Powerwolf,5,171,2,13,,0,1,4,1,3,3,4,3,4,4
+pw2,Powerwolf - Fire And Forgive (bars 170-185),Powerwolf,6,171,2,10,,0,1,1,1,1,1,1,1,1,1
+pw2,Powerwolf - Fire And Forgive (bars 170-185),Powerwolf,7,172,1,12,bend,0,1,3,1,3,3,3,3,1,3
+pw2,Powerwolf - Fire And Forgive (bars 170-185),Powerwolf,8,172,1,12,bend,0,1,3,1,3,3,3,3,1,3
+pw2,Powerwolf - Fire And Forgive (bars 170-185),Powerwolf,9,173,1,10,slide,0,1,1,1,1,1,1,1,1,1
+pw2,Powerwolf - Fire And Forgive (bars 170-185),Powerwolf,10,174,2,12,,0,1,1,1,3,3,3,3,1,3
+pw2,Powerwolf - Fire And Forgive (bars 170-185),Powerwolf,11,174,2,13,,0,1,2,1,2,2,2,2,2,4
+pw2,Powerwolf - Fire And Forgive (bars 170-185),Powerwolf,12,174,2,15,,0,1,4,1,4,4,4,4,4,1
+pw2,Powerwolf - Fire And Forgive (bars 170-185),Powerwolf,13,175,1,12,vib,0,1,1,1,1,1,1,1,1,1
+pw2,Powerwolf - Fire And Forgive (bars 170-185),Powerwolf,14,175,1,15,bend,0,1,3,1,3,3,3,3,4,4
+pw2,Powerwolf - Fire And Forgive (bars 170-185),Powerwolf,15,175,1,15,bend,0,1,3,1,3,3,3,3,4,4
+pw2,Powerwolf - Fire And Forgive (bars 170-185),Powerwolf,16,176,1,15,bend,0,1,3,1,3,3,3,3,1,4
+pw2,Powerwolf - Fire And Forgive (bars 170-185),Powerwolf,17,176,1,15,bend,0,1,3,1,3,3,3,3,1,4
+pw2,Powerwolf - Fire And Forgive (bars 170-185),Powerwolf,18,177,1,15,bend,0,1,3,1,3,3,3,3,1,4
+pw2,Powerwolf - Fire And Forgive (bars 170-185),Powerwolf,19,178,2,10,"slide,vib",0,1,1,1,1,1,1,1,1,1
+pw2,Powerwolf - Fire And Forgive (bars 170-185),Powerwolf,20,178,2,13,,0,1,4,1,3,3,4,3,4,4
+pw2,Powerwolf - Fire And Forgive (bars 170-185),Powerwolf,21,179,1,13,,0,1,4,1,3,3,4,3,4,4
+pw2,Powerwolf - Fire And Forgive (bars 170-185),Powerwolf,22,179,1,12,,0,1,3,1,2,2,3,2,3,3
+pw2,Powerwolf - Fire And Forgive (bars 170-185),Powerwolf,23,179,2,13,,0,1,4,1,3,3,4,3,4,4
+pw2,Powerwolf - Fire And Forgive (bars 170-185),Powerwolf,24,179,2,10,,0,1,1,1,1,1,1,1,1,1
+pw2,Powerwolf - Fire And Forgive (bars 170-185),Powerwolf,25,180,1,12,bend,0,1,3,1,3,3,3,3,1,3
+pw2,Powerwolf - Fire And Forgive (bars 170-185),Powerwolf,26,180,1,12,bend,0,1,3,1,3,3,3,3,1,3
+pw2,Powerwolf - Fire And Forgive (bars 170-185),Powerwolf,27,181,1,10,slide,0,1,1,1,2,2,2,2,1,1
+pw2,Powerwolf - Fire And Forgive (bars 170-185),Powerwolf,28,182,2,9,slide,0,1,1,1,1,1,1,1,1,1
+pw2,Powerwolf - Fire And Forgive (bars 170-185),Powerwolf,29,182,2,10,,0,1,2,1,2,2,2,2,2,2
+pw2,Powerwolf - Fire And Forgive (bars 170-185),Powerwolf,30,183,2,12,,0,1,4,1,4,3,4,1,1,4
+pw2,Powerwolf - Fire And Forgive (bars 170-185),Powerwolf,31,183,2,12,bend,0,1,3,1,3,3,3,1,1,4
+pw2,Powerwolf - Fire And Forgive (bars 170-185),Powerwolf,33,184,1,17,vib,0,1,1,1,2,2,4,3,1,1
+golden,Golden Hour,Golden Hour,1,1,4,6,,0,1,3,1,3,3,3,1,4,1
+golden,Golden Hour,Golden Hour,2,1,4,6,,0,1,3,1,3,3,3,1,4,1
+golden,Golden Hour,Golden Hour,3,1,4,6,,0,1,3,1,3,3,3,1,4,1
+golden,Golden Hour,Golden Hour,4,1,4,4,slide,0,1,1,1,1,1,1,3,3,1
+golden,Golden Hour,Golden Hour,5,1,4,2,,0,1,1,1,1,1,1,1,1,1
+golden,Golden Hour,Golden Hour,6,1,4,4,slide,0,1,3,1,3,3,3,3,3,3
+golden,Golden Hour,Golden Hour,7,1,4,6,,0,1,3,1,3,3,3,3,4,1
+golden,Golden Hour,Golden Hour,8,1,3,4,,0,1,1,1,1,1,1,1,3,1
+golden,Golden Hour,Golden Hour,9,2,3,6,slide,0,1,1,1,3,3,1,1,1,3
+golden,Golden Hour,Golden Hour,11,2,3,6,,0,1,1,1,3,3,1,1,1,3
+golden,Golden Hour,Golden Hour,12,2,3,8,,0,1,3,1,2,2,3,3,3,1
+golden,Golden Hour,Golden Hour,13,2,3,9,,0,1,3,1,3,3,4,4,4,2
+golden,Golden Hour,Golden Hour,15,3,3,6,,0,1,3,1,3,3,4,2,2,1
+golden,Golden Hour,Golden Hour,16,3,3,6,,0,1,3,1,3,3,4,2,2,1
+golden,Golden Hour,Golden Hour,17,3,2,5,,0,1,2,1,2,2,3,1,1,1
+golden,Golden Hour,Golden Hour,18,4,3,6,slide,0,1,3,1,3,3,4,2,3,2
+golden,Golden Hour,Golden Hour,19,4,3,8,slide,0,1,3,1,3,3,4,4,4,4
+golden,Golden Hour,Golden Hour,20,4,3,6,H/P,0,1,3,1,3,3,4,3,3,2
+golden,Golden Hour,Golden Hour,21,4,3,4,,0,1,1,1,1,1,2,1,1,1
+golden,Golden Hour,Golden Hour,22,4,3,4,,0,1,1,1,1,1,2,1,1,1
+golden,Golden Hour,Golden Hour,23,4,4,6,,0,1,3,1,3,3,4,3,3,3
+golden,Golden Hour,Golden Hour,24,4,3,4,,0,1,1,1,1,1,2,1,1,1
+golden,Golden Hour,Golden Hour,25,5,3,6,slide,0,1,3,1,3,3,4,2,3,3
+golden,Golden Hour,Golden Hour,26,5,3,8,slide,0,1,3,1,3,3,4,4,4,1
+golden,Golden Hour,Golden Hour,27,5,3,6,H/P,0,1,3,1,3,3,4,3,3,1
+golden,Golden Hour,Golden Hour,28,5,3,4,,0,1,1,1,1,1,2,1,1,1
+golden,Golden Hour,Golden Hour,29,5,3,6,slide,0,1,3,1,3,3,4,3,3,3
+golden,Golden Hour,Golden Hour,30,5,3,8,slide,0,1,3,1,3,3,4,4,4,1
+golden,Golden Hour,Golden Hour,31,5,3,6,H/P,0,1,3,1,3,3,4,2,3,1
+golden,Golden Hour,Golden Hour,32,5,3,4,,0,1,1,1,1,1,2,3,1,1
+golden,Golden Hour,Golden Hour,33,6,3,4,slide,0,1,1,1,1,1,2,3,3,1
+golden,Golden Hour,Golden Hour,34,6,3,2,,0,1,1,1,1,1,2,1,1,1
+golden,Golden Hour,Golden Hour,35,7,4,6,,0,1,1,1,1,1,1,1,1,1
+golden,Golden Hour,Golden Hour,36,7,4,9,,0,1,4,1,4,4,4,4,4,4
+golden,Golden Hour,Golden Hour,37,7,4,7,,0,1,2,1,2,2,2,2,2,2
+golden,Golden Hour,Golden Hour,38,7,4,6,,0,1,1,1,3,3,3,1,1,1
+golden,Golden Hour,Golden Hour,39,8,4,6,slide,0,1,1,1,3,3,3,1,1,1
+golden,Golden Hour,Golden Hour,40,8,4,11,,0,1,1,1,3,3,3,3,4,1
+golden,Golden Hour,Golden Hour,41,9,3,9,,0,1,1,1,1,1,1,1,1,1
+golden,Golden Hour,Golden Hour,42,9,3,11,,0,1,3,1,1,1,2,1,3,3
+golden,Golden Hour,Golden Hour,43,9,3,11,H/P,0,1,1,1,1,1,2,1,3,3
+golden,Golden Hour,Golden Hour,44,10,3,13,vib,0,1,3,1,3,3,4,3,1,1
+golden,Golden Hour,Golden Hour,45,11,3,13,vib,0,1,3,1,3,3,4,3,1,1
+golden,Golden Hour,Golden Hour,46,12,4,11,slide,0,1,3,1,1,1,2,1,4,1
+golden,Golden Hour,Golden Hour,47,12,3,8,,0,1,1,1,2,2,1,2,1,1
+golden,Golden Hour,Golden Hour,48,13,2,12,slide,0,1,3,1,3,3,3,3,3,1
+golden,Golden Hour,Golden Hour,49,13,2,10,,0,1,1,1,1,1,1,1,1,1
+golden,Golden Hour,Golden Hour,51,13,3,11,H/P,0,1,1,1,2,2,2,2,2,2
+golden,Golden Hour,Golden Hour,52,14,3,13,vib,0,1,3,1,3,3,4,3,1,4
+golden,Golden Hour,Golden Hour,53,15,3,13,vib,0,1,3,1,3,3,4,3,4,4
+golden,Golden Hour,Golden Hour,55,15,4,11,,0,1,3,1,2,2,3,1,4,2
+golden,Golden Hour,Golden Hour,56,15,3,9,slide,0,1,1,1,1,1,1,2,2,1
+golden,Golden Hour,Golden Hour,57,15,3,8,,0,1,1,1,1,1,1,1,1,1
+golden,Golden Hour,Golden Hour,59,16,2,16,,0,1,1,1,2,2,2,2,4,1
+golden,Golden Hour,Golden Hour,60,17,2,17,,0,1,2,1,1,1,1,1,1,2
+golden,Golden Hour,Golden Hour,61,17,2,19,,0,1,4,1,3,3,3,3,3,4
+golden,Golden Hour,Golden Hour,62,18,2,19,bend,0,1,3,1,3,3,3,3,1,4
+golden,Golden Hour,Golden Hour,63,19,2,19,bend,0,1,3,1,3,3,3,3,1,4
+golden,Golden Hour,Golden Hour,64,20,2,14,,0,1,1,1,1,1,1,1,1,1
+golden,Golden Hour,Golden Hour,65,20,2,16,,0,1,3,1,2,2,2,3,3,3
+golden,Golden Hour,Golden Hour,66,21,1,17,bend,0,1,3,1,3,3,3,1,1,4
+golden,Golden Hour,Golden Hour,67,21,1,17,vib,0,1,3,1,3,3,3,1,1,4
+golden,Golden Hour,Golden Hour,68,22,2,19,bend,0,1,3,1,3,3,3,3,1,1
+golden,Golden Hour,Golden Hour,71,23,2,12,,0,1,1,1,1,1,1,2,2,1
+golden,Golden Hour,Golden Hour,72,23,1,12,slide,0,1,1,1,1,1,1,2,2,1
+golden,Golden Hour,Golden Hour,73,23,1,11,,0,1,1,1,1,1,1,1,1,1
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,2,1,1,15,bend,0,1,3,1,3,3,3,4,1,1
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,4,2,1,15,,0,1,3,1,3,3,3,4,4,1
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,5,2,1,12,,0,1,1,1,1,1,1,1,1,1
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,6,2,1,14,,0,1,3,1,3,3,3,3,3,3
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,7,2,2,15,,0,1,4,1,4,4,4,4,4,4
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,8,2,1,12,,0,1,1,1,1,1,1,1,1,1
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,9,2,2,12,,0,1,1,1,1,1,1,1,1,1
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,10,2,2,15,bend+vib,0,1,3,1,3,3,3,4,4,4
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,11,3,1,12,,0,1,1,1,1,1,1,1,1,1
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,12,3,2,15,H/P,0,1,4,1,4,4,4,4,4,4
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,13,3,2,12,,0,1,1,1,1,1,1,1,1,1
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,14,3,3,14,bend,0,1,3,1,3,3,3,3,3,3
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,15,3,2,12,,0,1,1,1,1,1,1,1,1,1
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,16,3,2,15,,0,1,4,1,4,4,4,4,4,4
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,17,3,1,12,,0,1,1,1,1,1,1,1,1,1
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,18,3,1,15,,0,1,4,1,4,4,4,4,4,4
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,19,3,1,14,H/P,0,1,3,1,3,3,3,3,3,3
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,20,3,1,12,,0,1,1,1,1,1,1,1,1,1
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,21,3,2,15,,0,1,4,1,4,4,4,4,4,4
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,22,3,1,14,,0,1,3,1,3,3,3,3,3,3
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,23,3,1,12,,0,1,1,1,1,1,1,1,1,1
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,24,3,2,15,H/P,0,1,4,1,4,4,4,4,4,4
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,25,3,2,12,,0,1,1,1,1,1,1,1,1,1
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,26,4,2,15,,0,1,4,1,4,4,4,4,4,4
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,27,4,1,12,,0,1,1,1,1,1,1,1,4,1
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,28,4,2,15,H/P,0,1,4,1,4,4,4,4,4,4
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,29,4,2,12,,0,1,1,1,1,1,1,1,4,1
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,30,4,3,14,,0,1,3,1,3,3,3,3,4,3
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,31,4,2,15,H/P,0,1,4,1,4,4,4,4,4,4
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,32,4,2,12,,0,1,1,1,1,1,1,1,4,1
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,33,4,3,14,bend,0,1,3,1,3,3,3,3,4,3
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,34,4,2,15,H/P,0,1,4,1,4,4,4,4,4,4
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,35,4,2,12,,0,1,1,1,1,1,1,1,4,1
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,36,4,3,14,bend,0,1,3,1,3,3,3,3,4,3
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,37,4,3,14,H/P,0,1,3,1,3,3,3,3,4,3
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,38,4,3,12,,0,1,1,1,1,1,1,1,4,1
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,39,4,4,14,,0,1,3,1,3,3,3,3,4,3
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,40,4,3,7,,0,1,3,1,3,3,3,3,3,1
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,41,4,2,5,,0,1,1,1,1,1,1,1,1,1
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,42,5,2,8,,0,1,4,1,4,4,4,4,4,4
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,43,5,1,5,,0,1,1,1,1,1,1,1,4,1
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,44,5,1,7,,0,1,3,1,3,3,3,3,4,3
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,45,5,1,6,,0,1,2,1,2,2,2,2,4,2
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,46,5,1,5,,0,1,1,1,1,1,1,1,4,1
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,47,5,2,8,,0,1,4,1,4,4,4,4,4,4
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,48,5,2,5,,0,1,1,1,1,1,1,1,4,1
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,49,5,3,7,,0,1,3,1,3,3,3,3,4,3
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,50,5,2,5,,0,1,1,1,1,1,1,1,4,1
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,51,5,2,7,,0,1,3,1,3,3,3,3,4,3
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,52,5,3,4,,0,1,1,1,2,2,3,2,3,1
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,53,5,2,5,,0,1,2,1,3,3,4,3,4,2
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,54,5,2,3,,0,1,1,1,2,2,2,1,2,1
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,55,5,3,4,H/P,0,1,3,1,3,3,3,2,3,2
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,56,5,3,2,,0,1,1,1,1,1,1,1,1,1
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,57,5,4,5,,0,1,4,1,4,4,4,4,4,4
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,58,5,3,4,,0,1,3,1,3,3,3,3,3,3
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,59,5,3,2,,0,1,1,1,1,1,1,1,1,1
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,60,6,4,5,,0,1,4,1,4,4,4,4,4,4
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,61,6,4,2,,0,1,1,1,1,1,1,1,1,1
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,62,6,5,5,,0,1,4,1,4,4,4,4,4,4
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,63,6,4,5,,0,1,4,1,4,4,4,4,4,4
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,64,6,4,2,,0,1,1,1,1,1,1,1,1,1
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,65,6,5,5,,0,1,4,1,4,4,4,4,4,4
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,66,6,5,2,,0,1,1,1,1,1,1,1,1,1
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,67,6,4,2,,0,1,1,1,1,1,1,1,1,1
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,69,6,5,2,,0,1,1,1,1,1,1,1,1,1
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,71,6,6,3,,0,1,3,1,2,2,2,2,2,2
+cliffs,Cliffs of Dover (bars 1-7),Cliffs of Dover,73,7,2,8,bend,0,1,3,1,3,3,3,3,1,1
+xmas,Christmas Truce (bars 103-120),Christmas Truce,1,103,3,9,,0,1,1,1,3,3,3,3,4,1
+xmas,Christmas Truce (bars 103-120),Christmas Truce,2,103,4,10,,0,1,2,1,4,4,4,4,4,2
+xmas,Christmas Truce (bars 103-120),Christmas Truce,3,103,3,7,,0,1,1,1,1,1,1,1,2,1
+xmas,Christmas Truce (bars 103-120),Christmas Truce,4,103,3,9,,0,1,3,1,3,3,3,3,4,3
+xmas,Christmas Truce (bars 103-120),Christmas Truce,5,103,2,6,,0,1,1,1,1,1,1,1,1,1
+xmas,Christmas Truce (bars 103-120),Christmas Truce,6,103,2,8,,0,1,3,1,3,3,3,3,3,3
+xmas,Christmas Truce (bars 103-120),Christmas Truce,7,103,3,7,,0,1,2,1,2,2,2,2,2,2
+xmas,Christmas Truce (bars 103-120),Christmas Truce,8,103,2,8,slide,0,1,3,1,3,3,3,3,3,3
+xmas,Christmas Truce (bars 103-120),Christmas Truce,9,104,2,13,,0,1,3,1,3,3,3,2,2,1
+xmas,Christmas Truce (bars 103-120),Christmas Truce,10,104,2,12,,0,1,2,1,2,2,2,1,1,1
+xmas,Christmas Truce (bars 103-120),Christmas Truce,11,104,3,14,,0,1,3,1,3,3,4,3,3,3
+xmas,Christmas Truce (bars 103-120),Christmas Truce,12,104,3,12,H/P,0,1,1,1,1,1,2,1,1,1
+xmas,Christmas Truce (bars 103-120),Christmas Truce,13,104,3,14,,0,1,3,1,3,3,4,3,3,3
+xmas,Christmas Truce (bars 103-120),Christmas Truce,14,104,2,12,,0,1,1,1,1,1,2,1,1,1
+xmas,Christmas Truce (bars 103-120),Christmas Truce,15,105,2,13,,0,1,2,1,2,2,3,2,2,2
+xmas,Christmas Truce (bars 103-120),Christmas Truce,16,105,5,15,,0,1,4,1,4,4,4,4,4,4
+xmas,Christmas Truce (bars 103-120),Christmas Truce,17,105,4,14,,0,1,3,1,3,3,3,3,3,3
+xmas,Christmas Truce (bars 103-120),Christmas Truce,18,105,3,12,,0,1,1,1,1,1,1,1,1,1
+xmas,Christmas Truce (bars 103-120),Christmas Truce,19,105,2,13,,0,1,2,1,2,2,2,2,2,2
+xmas,Christmas Truce (bars 103-120),Christmas Truce,20,105,2,15,,0,1,4,1,4,4,4,4,4,4
+xmas,Christmas Truce (bars 103-120),Christmas Truce,21,105,4,12,,0,1,1,1,1,1,1,1,1,1
+xmas,Christmas Truce (bars 103-120),Christmas Truce,22,105,3,12,,0,1,1,1,1,1,1,1,1,1
+xmas,Christmas Truce (bars 103-120),Christmas Truce,23,105,2,12,,0,1,1,1,1,1,1,1,1,1
+xmas,Christmas Truce (bars 103-120),Christmas Truce,24,105,2,15,,0,1,4,1,4,3,4,4,4,4
+xmas,Christmas Truce (bars 103-120),Christmas Truce,25,106,2,15,bend,0,1,3,1,3,3,3,4,4,4
+xmas,Christmas Truce (bars 103-120),Christmas Truce,27,106,2,13,,0,1,1,1,1,1,1,2,2,2
+xmas,Christmas Truce (bars 103-120),Christmas Truce,28,106,2,15,,0,1,3,1,3,4,3,3,4,4
+xmas,Christmas Truce (bars 103-120),Christmas Truce,29,106,2,13,,0,1,1,1,1,2,1,2,2,2
+xmas,Christmas Truce (bars 103-120),Christmas Truce,30,106,2,12,vib,0,1,1,1,1,1,1,1,1,1
+xmas,Christmas Truce (bars 103-120),Christmas Truce,31,106,3,14,,0,1,3,1,3,3,3,3,3,3
+xmas,Christmas Truce (bars 103-120),Christmas Truce,32,106,3,12,,0,1,1,1,3,3,4,3,1,1
+xmas,Christmas Truce (bars 103-120),Christmas Truce,33,107,3,12,,0,1,3,1,3,3,4,3,4,1
+xmas,Christmas Truce (bars 103-120),Christmas Truce,34,107,4,10,,0,1,1,1,1,1,2,1,2,1
+xmas,Christmas Truce (bars 103-120),Christmas Truce,35,107,3,12,,0,1,3,1,3,3,4,3,4,3
+xmas,Christmas Truce (bars 103-120),Christmas Truce,36,107,3,10,,0,1,1,1,2,2,2,2,2,1
+xmas,Christmas Truce (bars 103-120),Christmas Truce,37,107,3,9,,0,1,1,1,1,1,1,1,1,1
+xmas,Christmas Truce (bars 103-120),Christmas Truce,38,107,4,10,,0,1,1,1,2,2,2,2,2,2
+xmas,Christmas Truce (bars 103-120),Christmas Truce,39,107,4,12,,0,1,3,1,4,4,4,2,4,4
+xmas,Christmas Truce (bars 103-120),Christmas Truce,40,107,3,12,,0,1,4,1,4,4,4,2,4,4
+xmas,Christmas Truce (bars 103-120),Christmas Truce,41,107,4,12,,0,1,3,1,4,4,4,2,4,4
+xmas,Christmas Truce (bars 103-120),Christmas Truce,42,108,3,9,,0,1,3,1,2,2,2,3,4,1
+xmas,Christmas Truce (bars 103-120),Christmas Truce,43,108,4,7,,0,1,1,1,1,1,1,1,3,1
+xmas,Christmas Truce (bars 103-120),Christmas Truce,44,108,3,9,,0,1,3,1,4,4,4,3,4,3
+xmas,Christmas Truce (bars 103-120),Christmas Truce,45,108,3,7,,0,1,1,1,2,2,2,3,3,1
+xmas,Christmas Truce (bars 103-120),Christmas Truce,46,108,3,5,,0,1,1,1,1,1,1,1,1,1
+xmas,Christmas Truce (bars 103-120),Christmas Truce,47,108,4,9,,0,1,3,1,4,4,4,4,4,1
+xmas,Christmas Truce (bars 103-120),Christmas Truce,48,108,4,7,vib,0,1,1,1,3,3,3,3,3,1
+xmas,Christmas Truce (bars 103-120),Christmas Truce,50,108,4,5,,0,1,1,1,1,1,1,1,1,1
+xmas,Christmas Truce (bars 103-120),Christmas Truce,51,109,3,5,,0,1,1,1,1,1,1,1,1,1
+xmas,Christmas Truce (bars 103-120),Christmas Truce,52,109,5,7,,0,1,3,1,3,3,3,3,3,3
+xmas,Christmas Truce (bars 103-120),Christmas Truce,53,109,4,5,,0,1,1,1,1,1,1,1,1,1
+xmas,Christmas Truce (bars 103-120),Christmas Truce,54,109,3,5,,0,1,1,1,1,1,1,1,1,1
+xmas,Christmas Truce (bars 103-120),Christmas Truce,55,109,4,5,,0,1,1,1,1,1,1,1,1,1
+xmas,Christmas Truce (bars 103-120),Christmas Truce,56,109,3,7,,0,1,3,1,3,3,3,3,3,3
+xmas,Christmas Truce (bars 103-120),Christmas Truce,57,109,5,5,,0,1,1,1,1,1,1,1,1,1
+xmas,Christmas Truce (bars 103-120),Christmas Truce,58,109,4,5,,0,1,1,1,1,1,1,1,1,1
+xmas,Christmas Truce (bars 103-120),Christmas Truce,59,109,3,7,,0,1,4,1,3,3,3,3,3,3
+xmas,Christmas Truce (bars 103-120),Christmas Truce,60,109,4,7,,0,1,3,1,3,3,3,3,3,3
+xmas,Christmas Truce (bars 103-120),Christmas Truce,61,110,3,9,,0,1,3,1,4,4,4,2,4,1
+xmas,Christmas Truce (bars 103-120),Christmas Truce,62,110,3,7,,0,1,1,1,2,2,2,3,3,1
+xmas,Christmas Truce (bars 103-120),Christmas Truce,63,110,3,5,,0,1,1,1,1,1,1,1,1,1
+xmas,Christmas Truce (bars 103-120),Christmas Truce,64,110,3,7,vib,0,1,3,1,3,3,3,3,3,3
+xmas,Christmas Truce (bars 103-120),Christmas Truce,65,110,2,12,,0,1,1,1,1,1,1,1,4,1
+xmas,Christmas Truce (bars 103-120),Christmas Truce,66,111,2,13,,0,1,2,1,2,2,2,2,2,2
+xmas,Christmas Truce (bars 103-120),Christmas Truce,67,111,3,12,,0,1,1,1,1,1,1,1,1,1
+xmas,Christmas Truce (bars 103-120),Christmas Truce,68,111,2,13,,0,1,2,1,2,2,2,2,2,2
+xmas,Christmas Truce (bars 103-120),Christmas Truce,69,111,2,15,,0,1,3,1,3,3,4,4,4,4
+xmas,Christmas Truce (bars 103-120),Christmas Truce,70,111,2,15,bend,0,1,3,1,3,3,3,4,4,4
+xmas,Christmas Truce (bars 103-120),Christmas Truce,71,111,2,15,,0,1,3,1,3,3,3,4,4,4
+xmas,Christmas Truce (bars 103-120),Christmas Truce,72,111,2,12,,0,1,1,1,1,1,1,1,1,1
+xmas,Christmas Truce (bars 103-120),Christmas Truce,73,111,3,12,,0,1,1,1,1,1,1,1,1,1
+xmas,Christmas Truce (bars 103-120),Christmas Truce,74,112,2,15,,0,1,2,1,2,4,4,2,3,4
+xmas,Christmas Truce (bars 103-120),Christmas Truce,75,112,3,14,,0,1,1,1,1,3,3,1,2,3
+xmas,Christmas Truce (bars 103-120),Christmas Truce,76,112,2,15,,0,1,2,1,2,1,4,2,3,4
+xmas,Christmas Truce (bars 103-120),Christmas Truce,77,112,2,17,,0,1,3,1,3,3,3,4,4,1
+xmas,Christmas Truce (bars 103-120),Christmas Truce,78,112,2,17,bend,0,1,3,1,3,3,3,4,4,1
+xmas,Christmas Truce (bars 103-120),Christmas Truce,79,112,2,17,,0,1,3,1,3,3,3,4,4,1
+xmas,Christmas Truce (bars 103-120),Christmas Truce,80,112,2,13,,0,1,1,1,1,1,1,1,1,1
+xmas,Christmas Truce (bars 103-120),Christmas Truce,81,112,3,14,,0,1,2,1,2,2,2,2,2,2
+xmas,Christmas Truce (bars 103-120),Christmas Truce,82,113,2,18,,0,1,2,1,3,3,4,2,2,1
+xmas,Christmas Truce (bars 103-120),Christmas Truce,83,113,3,17,,0,1,1,1,2,2,3,1,1,1
+xmas,Christmas Truce (bars 103-120),Christmas Truce,84,113,2,18,,0,1,2,1,3,1,4,2,2,2
+xmas,Christmas Truce (bars 103-120),Christmas Truce,85,113,2,20,,0,1,3,1,3,3,3,4,4,4
+xmas,Christmas Truce (bars 103-120),Christmas Truce,86,113,2,20,bend,0,1,3,1,3,3,3,4,4,4
+xmas,Christmas Truce (bars 103-120),Christmas Truce,87,113,2,20,,0,1,3,1,3,3,3,4,4,4
+xmas,Christmas Truce (bars 103-120),Christmas Truce,88,113,2,17,,0,1,1,1,3,3,3,1,1,1
+xmas,Christmas Truce (bars 103-120),Christmas Truce,89,113,3,17,,0,1,1,1,3,3,3,1,1,1
+xmas,Christmas Truce (bars 103-120),Christmas Truce,90,114,2,17,bend,0,1,3,1,3,3,3,1,4,1
+xmas,Christmas Truce (bars 103-120),Christmas Truce,91,114,2,17,,0,1,3,1,3,3,3,1,4,1
+xmas,Christmas Truce (bars 103-120),Christmas Truce,92,114,2,13,,0,1,1,1,1,1,1,1,2,1
+xmas,Christmas Truce (bars 103-120),Christmas Truce,93,114,2,13,slide,0,1,1,1,1,1,1,1,2,1
+xmas,Christmas Truce (bars 103-120),Christmas Truce,94,114,2,15,,0,1,1,1,1,1,1,2,4,3
+xmas,Christmas Truce (bars 103-120),Christmas Truce,95,114,2,12,,0,1,1,1,3,3,3,3,1,1
+xmas,Christmas Truce (bars 103-120),Christmas Truce,96,115,2,13,,0,1,2,1,4,4,4,4,4,2
+xmas,Christmas Truce (bars 103-120),Christmas Truce,97,115,2,10,,0,1,1,1,1,1,1,1,1,1
+xmas,Christmas Truce (bars 103-120),Christmas Truce,98,115,2,13,,0,1,4,1,4,4,4,4,4,4
+xmas,Christmas Truce (bars 103-120),Christmas Truce,99,115,2,12,,0,1,3,1,3,3,3,3,3,3
+xmas,Christmas Truce (bars 103-120),Christmas Truce,100,115,2,10,,0,1,1,1,1,1,1,1,1,1
+xmas,Christmas Truce (bars 103-120),Christmas Truce,101,116,2,13,,0,1,4,1,4,4,4,3,4,4
+xmas,Christmas Truce (bars 103-120),Christmas Truce,102,116,2,12,H/P,0,1,3,1,3,3,3,3,3,3
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,1,112,1,10,H/P,0,1,1,1,1,1,2,1,3,1
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,2,112,1,12,H/P,0,1,3,1,3,3,4,3,4,3
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,3,112,1,10,,0,1,1,1,1,1,2,1,3,1
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,4,112,2,11,H/P,0,1,4,1,4,4,4,4,4,2
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,5,112,2,10,H/P,0,1,3,1,3,3,3,3,3,1
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,6,112,2,8,,0,1,1,1,1,1,1,1,1,1
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,7,112,3,10,H/P,0,1,3,1,3,3,3,2,3,3
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,8,112,3,9,,0,1,2,1,2,2,2,1,2,2
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,9,112,1,13,,0,1,1,1,1,1,3,4,4,1
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,10,112,1,13,,0,1,1,1,1,1,3,4,4,1
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,11,112,1,13,,0,1,1,1,1,1,3,4,4,1
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,12,113,1,13,slide,0,1,1,1,1,1,3,4,4,1
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,13,113,1,10,,0,1,1,1,1,1,3,1,1,1
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,14,113,1,10,,0,1,1,1,1,1,3,1,1,1
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,15,113,1,10,,0,1,1,1,1,1,3,1,1,1
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,16,113,1,10,,0,1,1,1,1,1,3,1,1,1
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,17,113,2,11,,0,1,2,1,2,2,4,2,2,2
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,18,113,2,11,,0,1,2,1,2,2,4,2,2,2
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,19,113,2,11,,0,1,2,1,2,2,4,2,2,2
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,20,114,2,11,slide,0,1,2,1,2,2,4,2,2,2
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,21,114,2,10,,0,1,2,1,2,2,4,1,1,1
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,22,114,2,10,,0,1,2,1,2,2,4,1,1,1
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,23,114,2,10,,0,1,2,1,2,2,4,1,1,1
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,24,114,2,10,,0,1,2,1,2,2,4,1,1,1
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,25,114,1,12,,0,1,3,1,1,1,3,3,3,3
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,26,114,1,12,,0,1,3,1,1,1,3,3,3,3
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,27,114,1,12,,0,1,3,1,1,1,3,3,3,3
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,28,115,1,12,slide,0,1,3,1,1,1,3,3,4,3
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,29,115,1,9,,0,1,1,1,1,1,3,1,1,1
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,30,115,1,9,,0,1,1,1,1,1,3,1,1,1
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,31,115,1,9,,0,1,1,1,1,1,3,1,1,1
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,32,115,1,9,,0,1,1,1,1,1,3,1,1,1
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,33,115,2,10,,0,1,2,1,2,2,4,2,2,2
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,34,115,2,10,,0,1,2,1,2,2,4,2,2,2
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,35,115,2,10,,0,1,2,1,2,2,4,2,2,2
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,36,116,2,10,,0,1,2,1,2,2,4,2,2,2
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,37,116,3,9,,0,1,1,1,1,1,3,1,1,1
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,38,116,3,9,,0,1,1,1,1,1,3,1,1,1
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,39,116,3,9,,0,1,1,1,1,1,3,1,1,1
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,40,116,3,9,,0,1,1,1,1,1,3,1,1,1
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,41,116,3,10,,0,1,2,1,2,2,4,2,2,2
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,42,116,3,10,,0,1,2,1,2,2,4,2,2,2
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,43,116,3,9,,0,1,1,1,1,1,3,1,1,1
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,44,117,3,9,,0,1,1,1,1,1,3,1,1,1
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,45,117,3,10,,0,1,2,1,2,2,4,2,2,2
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,46,117,3,10,,0,1,2,1,2,2,4,2,2,2
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,47,117,3,9,,0,1,1,1,1,1,3,1,1,1
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,48,117,3,9,,0,1,1,1,1,1,3,1,1,1
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,49,117,2,11,,0,1,3,1,2,2,2,2,3,3
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,50,117,2,11,,0,1,3,1,2,2,2,2,3,3
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,51,117,2,10,,0,1,2,1,1,1,1,1,2,2
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,52,118,2,10,,0,1,2,1,1,1,1,1,1,2
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,53,118,1,12,,0,1,4,1,3,3,3,3,3,4
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,54,118,1,12,,0,1,4,1,3,3,3,3,3,4
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,55,118,2,10,,0,1,3,1,1,1,1,1,1,2
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,56,118,2,10,,0,1,3,1,1,1,1,1,1,2
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,57,118,2,11,,0,1,3,1,2,2,2,2,2,3
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,58,118,2,11,,0,1,3,1,2,2,2,2,2,3
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,59,118,2,10,,0,1,2,1,1,1,1,1,1,2
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,60,119,3,12,bend,0,1,3,1,3,3,3,3,1,4
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,61,120,4,10,,0,1,1,1,1,1,1,1,1,2
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,62,120,4,12,,0,1,2,1,2,2,2,3,3,4
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,63,120,4,14,,0,1,4,1,4,4,4,4,4,1
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,64,120,3,10,,0,1,1,1,1,1,1,1,1,1
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,65,120,3,12,,0,1,2,1,2,2,2,3,3,3
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,66,120,3,14,,0,1,4,1,4,4,4,4,4,1
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,67,120,2,11,,0,1,1,1,1,1,1,1,2,1
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,68,120,2,13,,0,1,2,1,2,2,2,3,4,3
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,69,120,2,15,,0,1,4,1,4,4,4,4,4,1
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,70,120,1,12,,0,1,1,1,1,1,2,2,3,1
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,71,120,1,13,,0,1,2,1,2,2,3,3,4,2
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,72,120,1,15,,0,1,4,1,1,1,1,1,4,4
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,73,121,1,17,bend,0,1,3,1,3,3,3,3,1,1
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,74,121,2,18,vib,0,1,3,1,3,3,4,4,2,2
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,76,122,2,15,vib,0,1,1,1,1,1,1,1,1,1
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,77,122,1,17,vib,0,1,3,1,3,3,3,3,3,3
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,78,123,1,17,bend,0,1,3,1,3,3,3,3,1,3
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,79,123,1,17,vib,0,1,3,1,3,3,3,3,1,3
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,80,123,1,18,bend,0,1,3,1,3,3,3,2,2,4
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,82,124,1,18,vib,0,1,3,1,3,3,3,2,2,4
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,83,124,1,17,vib,0,1,2,1,2,2,2,1,1,3
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,84,124,2,18,bend,0,1,3,1,3,3,3,2,2,4
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,87,126,2,18,,0,1,2,1,3,3,3,2,2,4
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,88,126,2,17,,0,1,1,1,1,1,2,1,1,3
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,89,126,1,20,,0,1,4,1,4,4,4,4,4,1
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,90,126,2,20,,0,1,4,1,4,4,4,4,4,1
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,91,126,1,18,,0,1,2,1,2,2,3,2,2,1
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,92,126,1,17,,0,1,1,1,1,1,2,1,1,1
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,93,126,2,18,,0,1,2,1,2,2,4,2,2,2
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,94,127,2,18,,0,1,2,1,2,2,4,2,4,2
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,95,127,1,17,,0,1,3,1,3,3,3,3,3,1
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,96,127,2,17,,0,1,2,1,3,3,3,3,3,1
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,97,127,1,17,,0,1,3,1,3,3,3,3,3,1
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,98,127,2,15,,0,1,1,1,1,1,1,1,1,1
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,99,127,1,17,,0,1,3,1,3,3,3,3,3,3
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,100,127,3,17,,0,1,2,1,3,3,3,3,3,3
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,101,127,1,17,,0,1,3,1,3,3,3,3,3,3
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,102,128,2,15,,0,1,1,1,1,1,1,1,1,1
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,103,128,1,17,,0,1,3,1,3,3,3,3,3,3
+verdun,Fields of Verdun (bars 112-130),Fields of Verdun,104,128,3,17,,0,1,3,1,3,3,3,3,3,3
+impossible,Impossible,Impossible,1,1,3,11,H/P,0,1,1,1,1,1,1,1,1,1
+impossible,Impossible,Impossible,2,1,3,13,H/P,0,1,3,1,3,3,3,2,3,3
+impossible,Impossible,Impossible,3,1,3,14,H/P,0,1,4,1,4,4,4,3,4,4
+impossible,Impossible,Impossible,4,1,2,12,H/P,0,1,1,1,1,1,2,1,2,2
+impossible,Impossible,Impossible,5,2,2,14,,0,1,3,1,3,3,4,3,3,4
+impossible,Impossible,Impossible,7,2,2,12,H/P,0,1,1,1,1,1,2,1,1,2
+impossible,Impossible,Impossible,8,3,2,14,,0,1,3,1,3,3,4,3,3,4
+impossible,Impossible,Impossible,9,3,2,12,,0,1,1,1,1,1,2,1,1,2
+impossible,Impossible,Impossible,10,3,3,14,,0,1,3,1,3,3,4,3,3,4
+impossible,Impossible,Impossible,11,3,3,13,H/P,0,1,2,1,2,2,3,2,2,3
+impossible,Impossible,Impossible,12,3,3,14,,0,1,3,1,3,3,4,3,3,4
+impossible,Impossible,Impossible,13,4,3,13,,0,1,2,1,2,2,3,2,4,3
+impossible,Impossible,Impossible,14,4,4,14,,0,1,4,1,4,4,4,3,4,4
+impossible,Impossible,Impossible,15,4,4,11,,0,1,1,1,2,2,2,3,3,1
+impossible,Impossible,Impossible,16,4,4,9,H/P,0,1,1,1,1,1,1,1,1,1
+impossible,Impossible,Impossible,17,4,4,11,H/P,0,1,4,1,3,3,3,3,3,3
+impossible,Impossible,Impossible,18,5,4,9,,0,1,1,1,1,1,1,1,3,1
+impossible,Impossible,Impossible,19,5,4,7,,0,1,1,1,1,1,1,1,1,1
+impossible,Impossible,Impossible,20,5,4,9,,0,1,3,1,2,2,2,2,3,3
+impossible,Impossible,Impossible,21,6,4,11,,0,1,3,1,4,4,4,4,4,1
+impossible,Impossible,Impossible,22,6,3,9,,0,1,1,1,2,2,2,3,4,1
+impossible,Impossible,Impossible,23,6,4,7,,0,1,1,1,1,1,1,1,2,1
+impossible,Impossible,Impossible,24,6,3,9,,0,1,3,1,3,3,4,3,4,3
+impossible,Impossible,Impossible,25,6,4,6,,0,1,1,1,1,1,1,1,1,1
+impossible,Impossible,Impossible,26,6,3,9,,0,1,4,1,3,3,4,3,4,4
+impossible,Impossible,Impossible,27,7,5,9,,0,1,1,1,3,3,4,3,4,4
+impossible,Impossible,Impossible,28,7,3,9,,0,1,2,1,3,3,4,3,4,4
+impossible,Impossible,Impossible,29,7,5,7,,0,1,1,1,1,1,2,1,2,2
+impossible,Impossible,Impossible,30,7,3,9,,0,1,3,1,3,3,4,3,4,4
+impossible,Impossible,Impossible,31,7,3,7,,0,1,1,1,1,1,2,1,2,2
+impossible,Impossible,Impossible,32,7,3,6,,0,1,1,1,3,3,3,3,1,1
+impossible,Impossible,Impossible,33,8,3,4,,0,1,1,1,1,1,1,1,1,1
+impossible,Impossible,Impossible,34,8,3,6,,0,1,3,1,3,3,3,3,3,3
+impossible,Impossible,Impossible,35,8,4,7,,0,1,4,1,4,4,4,4,4,4
+impossible,Impossible,Impossible,36,8,3,14,,0,1,3,1,2,2,4,2,4,1
+impossible,Impossible,Impossible,37,9,3,13,,0,1,2,1,3,3,3,3,3,1
+impossible,Impossible,Impossible,38,9,4,14,,0,1,3,1,4,4,4,4,4,2
+impossible,Impossible,Impossible,39,9,4,11,,0,1,1,1,1,1,1,1,1,1
+impossible,Impossible,Impossible,40,9,5,14,,0,1,4,1,4,4,4,4,4,4
+impossible,Impossible,Impossible,41,9,5,12,,0,1,2,1,2,2,2,2,2,2
+impossible,Impossible,Impossible,42,9,5,11,,0,1,1,1,1,1,1,1,1,1
+impossible,Impossible,Impossible,43,10,5,12,,0,1,2,1,2,2,2,2,1,2
+impossible,Impossible,Impossible,44,11,3,14,,0,1,3,1,1,3,3,2,1,4
+impossible,Impossible,Impossible,46,12,3,16,,0,1,3,1,3,4,4,3,4,1
+impossible,Impossible,Impossible,47,12,3,14,,0,1,1,1,1,2,3,2,2,1
+impossible,Impossible,Impossible,48,12,3,13,,0,1,1,1,1,1,2,1,1,1
+impossible,Impossible,Impossible,49,12,3,14,,0,1,2,1,1,1,1,2,2,2
+impossible,Impossible,Impossible,50,12,3,16,,0,1,3,1,2,2,2,3,4,4
+impossible,Impossible,Impossible,51,13,3,18,,0,1,3,1,4,4,4,4,4,1
+impossible,Impossible,Impossible,52,13,3,14,,0,1,1,1,1,1,1,1,1,1
+impossible,Impossible,Impossible,53,13,3,18,,0,1,4,1,4,4,4,4,4,1
+impossible,Impossible,Impossible,54,13,2,17,,0,1,3,1,3,3,3,3,4,1
+impossible,Impossible,Impossible,55,13,3,14,,0,1,1,1,1,1,1,1,1,1
+impossible,Impossible,Impossible,56,13,1,16,,0,1,3,1,3,3,3,2,3,3
+impossible,Impossible,Impossible,57,14,1,17,,0,1,3,1,2,2,4,3,1,4
+impossible,Impossible,Impossible,59,15,1,16,,0,1,2,1,1,1,3,2,1,3
+impossible,Impossible,Impossible,60,15,1,17,,0,1,3,1,2,2,4,3,2,4
+impossible,Impossible,Impossible,61,16,1,16,,0,1,2,1,1,1,3,2,4,3
+impossible,Impossible,Impossible,62,16,2,17,,0,1,3,1,4,4,4,3,4,4
+impossible,Impossible,Impossible,63,16,2,14,,0,1,1,1,2,2,2,3,3,1
+impossible,Impossible,Impossible,64,16,2,12,,0,1,1,1,1,1,1,1,1,1
+impossible,Impossible,Impossible,65,16,2,14,,0,1,3,1,3,3,3,3,3,3
+impossible,Impossible,Impossible,66,16,3,14,,0,1,2,1,3,3,3,3,3,3
+impossible,Impossible,Impossible,67,17,3,9,,0,1,1,1,1,1,1,1,1,1
+impossible,Impossible,Impossible,68,17,3,11,,0,1,3,1,3,3,3,3,3,3
+impossible,Impossible,Impossible,69,17,2,12,,0,1,4,1,4,4,4,4,4,4
+impossible,Impossible,Impossible,70,17,3,9,,0,1,1,1,1,1,1,1,1,1
+impossible,Impossible,Impossible,71,17,4,11,,0,1,3,1,3,3,3,3,3,3
+impossible,Impossible,Impossible,72,17,4,9,,0,1,1,1,1,1,1,1,1,1
+impossible,Impossible,Impossible,73,18,5,9,H/P,0,1,1,1,1,1,1,1,1,1
+impossible,Impossible,Impossible,74,18,5,11,H/P,0,1,3,1,3,3,3,3,3,3
+impossible,Impossible,Impossible,75,18,5,12,,0,1,4,1,4,4,4,4,4,4
+impossible,Impossible,Impossible,76,18,4,9,H/P,0,1,1,1,1,1,1,1,1,1
+impossible,Impossible,Impossible,77,18,4,11,H/P,0,1,3,1,3,3,3,3,3,3
+impossible,Impossible,Impossible,78,18,4,12,,0,1,4,1,4,4,4,4,4,4
+impossible,Impossible,Impossible,79,18,3,9,H/P,0,1,1,1,1,1,1,1,1,1
+impossible,Impossible,Impossible,80,18,3,11,H/P,0,1,2,1,2,2,2,3,3,3
+impossible,Impossible,Impossible,81,18,3,13,,0,1,4,1,4,4,4,4,4,1
+impossible,Impossible,Impossible,82,18,2,10,H/P,0,1,1,1,1,1,1,1,2,1
+impossible,Impossible,Impossible,83,18,2,12,H/P,0,1,2,1,2,2,2,3,4,3
+impossible,Impossible,Impossible,84,18,2,14,,0,1,4,1,4,4,4,4,4,1
+impossible,Impossible,Impossible,86,19,2,12,,0,1,2,1,2,2,2,3,3,1
+impossible,Impossible,Impossible,87,19,2,10,,0,1,1,1,1,1,1,1,1,1
+impossible,Impossible,Impossible,88,20,2,12,,0,1,2,1,2,2,2,3,3,3
+impossible,Impossible,Impossible,89,20,2,14,,0,1,4,1,4,4,4,3,4,1
+impossible,Impossible,Impossible,90,20,1,12,,0,1,2,1,3,3,3,1,3,1
+impossible,Impossible,Impossible,91,20,2,14,,0,1,4,1,4,4,4,3,4,3
+impossible,Impossible,Impossible,92,20,2,12,,0,1,2,1,2,2,2,3,3,1
+impossible,Impossible,Impossible,93,20,2,10,,0,1,1,1,1,1,1,1,1,1
+impossible,Impossible,Impossible,94,21,2,12,,0,1,2,1,2,2,2,3,3,3
+impossible,Impossible,Impossible,95,21,2,14,,0,1,4,1,4,4,4,3,4,1
+impossible,Impossible,Impossible,96,21,1,12,,0,1,2,1,3,3,3,1,3,1
+impossible,Impossible,Impossible,97,21,2,14,,0,1,4,1,4,4,4,3,4,3
+impossible,Impossible,Impossible,98,21,2,12,,0,1,2,1,2,2,2,3,3,1
+impossible,Impossible,Impossible,99,21,2,10,,0,1,1,1,1,1,1,1,1,1
+impossible,Impossible,Impossible,100,22,2,12,,0,1,2,1,2,2,2,3,3,3
+impossible,Impossible,Impossible,101,22,2,14,,0,1,4,1,4,4,4,3,4,1
+impossible,Impossible,Impossible,102,22,1,12,,0,1,2,1,3,3,3,1,3,1
+impossible,Impossible,Impossible,103,22,2,14,,0,1,4,1,4,4,4,3,4,3
+impossible,Impossible,Impossible,104,22,2,12,,0,1,2,1,2,2,2,3,3,1
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,1,139,2,10,H/P,0,1,4,1,4,4,4,4,4,1
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,2,139,2,6,,0,1,1,1,1,1,1,1,1,1
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,3,139,3,7,,0,1,2,1,2,2,2,2,2,2
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,4,139,4,7,,0,1,1,1,2,2,2,2,2,2
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,5,139,3,7,,0,1,2,1,2,2,2,2,2,2
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,6,139,2,6,,0,1,1,1,1,1,1,1,1,1
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,7,139,2,10,H/P,0,1,4,1,4,4,4,4,4,1
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,8,139,2,6,,0,1,1,1,1,1,1,1,1,1
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,9,140,1,10,H/P,0,1,4,1,4,4,4,4,4,1
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,10,140,1,6,,0,1,1,1,1,1,1,1,1,1
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,11,140,2,6,,0,1,1,1,1,1,1,1,1,1
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,12,140,3,7,,0,1,2,1,2,2,2,2,2,2
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,13,140,2,6,,0,1,1,1,1,1,1,1,1,1
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,14,140,1,6,,0,1,1,1,1,1,1,1,1,1
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,15,140,1,10,H/P,0,1,4,1,4,4,4,4,4,1
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,16,140,1,6,,0,1,1,1,1,1,1,1,1,1
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,17,141,1,8,H/P,0,1,4,1,4,4,4,3,4,3
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,18,141,1,5,,0,1,1,1,1,1,1,1,1,1
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,19,141,2,6,,0,1,2,1,2,2,2,2,2,2
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,20,141,3,5,,0,1,1,1,1,1,1,1,1,1
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,21,141,2,6,,0,1,2,1,2,2,2,2,2,2
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,22,141,1,5,,0,1,1,1,1,1,1,1,1,1
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,23,141,1,8,H/P,0,1,4,1,4,4,4,4,4,4
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,24,141,1,5,,0,1,1,1,1,1,1,1,1,1
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,25,142,2,8,H/P,0,1,4,1,4,4,4,4,4,4
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,26,142,2,5,,0,1,1,1,1,1,1,1,1,1
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,27,142,3,5,,0,1,2,1,1,1,1,1,1,1
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,28,142,4,5,,0,1,1,1,1,1,1,1,1,1
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,29,142,3,7,,0,1,3,1,3,3,3,3,3,3
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,30,142,2,5,,0,1,1,1,1,1,1,1,1,1
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,31,142,2,6,,0,1,2,1,1,1,1,2,2,2
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,32,142,2,8,,0,1,3,1,2,2,2,1,4,4
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,33,143,2,11,H/P,0,1,4,1,4,4,4,4,4,1
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,34,143,2,8,,0,1,2,1,2,3,2,1,2,1
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,35,143,3,7,,0,1,1,1,1,2,2,2,1,1
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,36,143,4,8,,0,1,2,1,2,3,3,3,2,2
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,37,143,3,7,,0,1,1,1,1,2,2,2,1,1
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,38,143,2,8,,0,1,2,1,2,1,1,1,2,2
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,39,143,2,11,H/P,0,1,4,1,4,4,4,4,4,1
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,40,143,2,8,,0,1,1,1,1,1,1,1,2,1
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,41,144,2,11,H/P,0,1,4,1,4,4,4,4,4,4
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,42,144,2,8,,0,1,1,1,1,1,1,1,1,1
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,43,144,3,8,,0,1,2,1,1,1,1,1,1,1
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,44,144,4,8,,0,1,1,1,1,1,1,1,1,1
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,45,144,3,8,,0,1,2,1,1,1,1,1,1,1
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,46,144,2,8,,0,1,1,1,1,1,1,1,1,1
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,47,144,2,11,H/P,0,1,4,1,4,4,4,4,4,4
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,48,144,2,8,,0,1,1,1,1,1,1,1,1,1
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,49,145,1,10,H/P,0,1,4,1,4,4,4,3,4,3
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,50,145,1,6,,0,1,1,1,1,1,1,1,1,1
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,51,145,2,6,,0,1,1,1,1,1,1,1,1,1
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,52,145,3,7,,0,1,2,1,2,2,2,2,2,2
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,53,145,2,6,,0,1,1,1,1,1,1,1,1,1
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,54,145,1,6,,0,1,1,1,1,1,1,1,1,1
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,55,145,1,10,H/P,0,1,4,1,4,4,4,4,4,1
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,56,145,1,6,,0,1,1,1,1,1,1,1,1,1
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,57,146,1,8,H/P,0,1,4,1,4,4,4,3,4,3
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,58,146,1,5,,0,1,1,1,1,1,1,1,1,1
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,59,146,2,6,,0,1,2,1,2,2,2,2,2,2
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,60,146,3,5,,0,1,1,1,1,1,1,1,1,1
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,61,146,2,8,,0,1,4,1,4,4,4,4,4,4
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,62,146,1,5,,0,1,1,1,1,1,1,1,1,1
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,63,146,1,6,,0,1,2,1,2,2,2,2,2,2
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,64,146,1,8,,0,1,4,1,1,1,1,1,4,4
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,65,147,2,8,,0,1,1,1,1,1,1,1,1,4
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,66,147,3,8,vib,0,1,1,1,1,1,1,1,1,4
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,67,147,2,8,vib,0,1,1,1,1,1,1,1,1,4
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,68,148,2,9,vib,0,1,3,1,2,2,2,2,2,1
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,69,148,2,8,H/P,0,1,1,1,1,1,1,1,1,1
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,70,148,2,9,,0,1,2,1,2,2,2,2,2,2
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,71,148,2,11,H/P,0,1,1,1,1,1,1,1,4,4
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,72,148,2,13,H/P,0,1,2,1,2,2,2,3,4,1
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,73,148,2,15,,0,1,4,1,4,4,4,4,4,3
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,74,148,1,11,H/P,0,1,1,1,1,1,1,1,4,1
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,75,148,1,13,H/P,0,1,2,1,2,2,2,3,4,3
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,76,148,1,15,,0,1,4,1,4,4,4,1,4,1
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,77,149,1,18,,0,1,3,1,3,3,4,4,3,4
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,78,149,2,16,,0,1,1,1,2,2,2,2,1,2
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,79,149,2,18,,0,1,1,1,4,4,4,3,3,4
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,80,150,3,15,vib,0,1,1,1,1,1,1,1,1,1
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,81,150,1,17,,0,1,2,1,3,3,3,3,3,3
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,82,151,1,22,H/P,0,1,4,1,4,4,4,4,4,1
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,83,151,1,17,,0,1,1,1,1,1,1,1,1,1
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,84,151,2,18,H/P,0,1,2,1,2,2,2,2,2,2
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,85,151,2,17,H/P,0,1,1,1,1,1,1,1,1,1
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,86,151,2,18,,0,1,2,1,2,2,2,2,2,2
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,87,151,1,17,H/P,0,1,1,1,1,1,1,1,1,1
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,88,151,1,20,H/P,0,1,4,1,4,4,4,4,4,4
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,89,151,1,17,,0,1,1,1,1,1,1,1,1,1
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,90,151,2,18,H/P,0,1,2,1,2,2,2,2,2,2
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,91,151,2,17,H/P,0,1,1,1,1,1,1,1,1,1
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,92,151,2,18,,0,1,2,1,2,2,2,2,2,2
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,93,152,1,13,H/P,0,1,1,1,1,1,1,1,1,1
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,94,152,1,17,H/P,0,1,4,1,4,4,4,4,4,1
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,95,152,1,13,,0,1,1,1,1,1,1,1,1,1
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,96,152,2,15,H/P,0,1,3,1,3,3,3,3,3,3
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,97,152,2,13,H/P,0,1,1,1,1,1,1,1,1,1
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,98,152,2,15,,0,1,3,1,3,3,3,3,3,3
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,99,152,1,13,H/P,0,1,1,1,1,1,1,1,1,1
+rorke,Rorke's Drift (bars 139-162),Rorke's Drift,100,152,1,15,H/P,0,1,3,1,3,3,3,3,3,3
+wedont,We Don't Talk Anymore,We Don't Talk Anymore,1,1,2,3,,0,1,3,1,3,3,3,3,3,1
+wedont,We Don't Talk Anymore,We Don't Talk Anymore,5,1,2,3,,0,1,3,1,3,3,3,3,3,1
+wedont,We Don't Talk Anymore,We Don't Talk Anymore,6,1,2,1,,0,1,1,1,1,1,1,1,1,1
+wedont,We Don't Talk Anymore,We Don't Talk Anymore,7,1,3,2,,0,1,2,1,2,2,2,2,2,2
+wedont,We Don't Talk Anymore,We Don't Talk Anymore,9,2,2,3,,0,1,3,1,3,3,3,3,3,3
+wedont,We Don't Talk Anymore,We Don't Talk Anymore,13,2,2,3,,0,1,3,1,3,3,3,3,3,3
+wedont,We Don't Talk Anymore,We Don't Talk Anymore,14,2,2,1,,0,1,1,1,1,1,1,1,1,1
+wedont,We Don't Talk Anymore,We Don't Talk Anymore,17,3,2,3,,0,1,3,1,3,3,3,3,3,3
+wedont,We Don't Talk Anymore,We Don't Talk Anymore,21,3,2,3,,0,1,3,1,3,3,3,3,3,3
+wedont,We Don't Talk Anymore,We Don't Talk Anymore,22,3,2,1,,0,1,1,1,1,1,1,1,1,1
+wedont,We Don't Talk Anymore,We Don't Talk Anymore,23,3,3,2,,0,1,2,1,2,2,2,2,2,2
+wedont,We Don't Talk Anymore,We Don't Talk Anymore,25,4,3,2,,0,1,2,1,2,2,2,2,2,2
+wedont,We Don't Talk Anymore,We Don't Talk Anymore,28,4,2,1,,0,1,1,1,1,1,1,1,1,1
+wedont,We Don't Talk Anymore,We Don't Talk Anymore,29,4,1,3,,0,1,3,1,3,3,3,3,3,3
+wedont,We Don't Talk Anymore,We Don't Talk Anymore,31,5,1,1,H/P,0,1,1,1,1,1,1,1,1,1
+wedont,We Don't Talk Anymore,We Don't Talk Anymore,33,5,2,3,,0,1,3,1,3,3,3,3,3,3
+wedont,We Don't Talk Anymore,We Don't Talk Anymore,35,5,2,3,,0,1,3,1,3,3,3,3,3,3
+wedont,We Don't Talk Anymore,We Don't Talk Anymore,39,5,2,3,,0,1,3,1,3,3,3,3,3,3
+wedont,We Don't Talk Anymore,We Don't Talk Anymore,40,5,2,1,,0,1,1,1,1,1,1,1,1,1
+wedont,We Don't Talk Anymore,We Don't Talk Anymore,41,5,3,2,,0,1,2,1,2,2,2,2,2,2
+wedont,We Don't Talk Anymore,We Don't Talk Anymore,43,6,2,3,,0,1,3,1,3,3,3,3,3,3
+wedont,We Don't Talk Anymore,We Don't Talk Anymore,47,6,2,3,,0,1,3,1,3,3,3,3,3,3
+wedont,We Don't Talk Anymore,We Don't Talk Anymore,48,6,2,1,,0,1,1,1,1,1,1,1,1,1
+wedont,We Don't Talk Anymore,We Don't Talk Anymore,51,7,2,3,,0,1,3,1,3,3,3,3,3,3
+wedont,We Don't Talk Anymore,We Don't Talk Anymore,55,7,2,3,,0,1,3,1,3,3,3,3,3,3
+wedont,We Don't Talk Anymore,We Don't Talk Anymore,56,7,2,1,,0,1,1,1,1,1,1,1,1,1
+wedont,We Don't Talk Anymore,We Don't Talk Anymore,57,7,3,2,,0,1,2,1,2,2,2,2,2,2
+wedont,We Don't Talk Anymore,We Don't Talk Anymore,59,8,3,2,,0,1,2,1,2,2,2,2,2,2
+wedont,We Don't Talk Anymore,We Don't Talk Anymore,62,8,2,1,,0,1,1,1,1,1,1,1,1,1
+wedont,We Don't Talk Anymore,We Don't Talk Anymore,63,8,1,3,,0,1,3,1,3,3,3,3,3,3
+wedont,We Don't Talk Anymore,We Don't Talk Anymore,65,9,1,1,H/P,0,1,1,1,1,1,1,1,1,1
+wedont,We Don't Talk Anymore,We Don't Talk Anymore,67,9,2,3,,0,1,3,1,3,3,3,3,3,3
+itruns,It Runs Through Me (bars 1-8),It Runs Through Me,1,1,4,9,,0,1,3,1,3,3,3,3,1,1
+itruns,It Runs Through Me (bars 1-8),It Runs Through Me,3,2,4,9,,0,1,3,1,3,3,3,3,3,1
+itruns,It Runs Through Me (bars 1-8),It Runs Through Me,4,2,3,7,,0,1,1,1,1,1,1,1,1,1
+itruns,It Runs Through Me (bars 1-8),It Runs Through Me,5,2,2,10,,0,1,4,1,4,4,4,4,4,4
+itruns,It Runs Through Me (bars 1-8),It Runs Through Me,6,2,2,7,,0,1,1,1,1,1,1,1,1,1
+itruns,It Runs Through Me (bars 1-8),It Runs Through Me,9,3,3,9,,0,1,3,1,3,3,3,3,3,3
+itruns,It Runs Through Me (bars 1-8),It Runs Through Me,10,3,3,7,,0,1,1,1,1,1,1,1,1,1
+itruns,It Runs Through Me (bars 1-8),It Runs Through Me,13,4,4,9,,0,1,3,1,3,3,3,3,3,3
+itruns,It Runs Through Me (bars 1-8),It Runs Through Me,14,4,3,7,,0,1,1,1,1,1,1,1,1,1
+itruns,It Runs Through Me (bars 1-8),It Runs Through Me,15,4,3,9,,0,1,3,1,3,3,3,3,3,3
+itruns,It Runs Through Me (bars 1-8),It Runs Through Me,16,4,2,7,H/P,0,1,1,1,1,1,1,1,1,1
+itruns,It Runs Through Me (bars 1-8),It Runs Through Me,17,4,2,8,H/P,0,1,2,1,2,2,2,2,2,2
+itruns,It Runs Through Me (bars 1-8),It Runs Through Me,18,5,2,7,,0,1,1,1,1,1,1,1,1,1
+itruns,It Runs Through Me (bars 1-8),It Runs Through Me,19,5,3,9,,0,1,3,1,3,3,3,3,3,3
+itruns,It Runs Through Me (bars 1-8),It Runs Through Me,20,5,3,7,,0,1,1,1,1,1,1,1,1,1
+itruns,It Runs Through Me (bars 1-8),It Runs Through Me,26,6,4,9,,0,1,3,1,3,3,3,3,3,3
+itruns,It Runs Through Me (bars 1-8),It Runs Through Me,27,6,3,7,,0,1,1,1,1,1,1,1,1,1
+itruns,It Runs Through Me (bars 1-8),It Runs Through Me,28,6,3,9,,0,1,3,1,3,3,3,3,3,3
+itruns,It Runs Through Me (bars 1-8),It Runs Through Me,29,6,2,7,H/P,0,1,1,1,1,1,1,1,1,1
+itruns,It Runs Through Me (bars 1-8),It Runs Through Me,30,6,2,8,H/P,0,1,2,1,2,2,2,2,2,2
+itruns,It Runs Through Me (bars 1-8),It Runs Through Me,31,7,2,7,,0,1,1,1,1,1,1,1,1,1
+itruns,It Runs Through Me (bars 1-8),It Runs Through Me,35,8,3,9,slide,0,1,3,1,3,3,3,3,3,3
+itruns,It Runs Through Me (bars 1-8),It Runs Through Me,36,8,3,7,,0,1,1,1,1,1,1,1,1,1

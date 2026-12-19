@@ -1,0 +1,4 @@
+pair,phrases_both_answered,v169_better,v169_worse,same_level_different_fingering,identical_fingering
+v16.9 vs annotator,41,2,16,10,13
+v16.9 vs B2,41,16,10,14,1
+v16.9 vs no-realism,41,5,4,12,20

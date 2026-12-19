@@ -1,0 +1,37 @@
+name,value,unit,kind,meaning,defined_in
+L,0.648,m,geometry,Guitar scale length. Fret r lies at L(1-2^(-r/12)) from the nut.,"hand_model.py, dp_solver.py"
+REACH_FWD,"{1:0, 2:1, 3:2, 4:3}",frets,hard rule,How many frets above the index finger's fret each finger (1 index ... 4 pinky) may reach.,hand_model.py
+HIGH_FRET,12,fret,hard rule,From this hand position upward every finger may stretch HIGH_BONUS fret(s) beyond the reach table.,hand_model.py
+HIGH_BONUS,1,frets,hard rule,Extra stretch allowed at HIGH_FRET and above.,hand_model.py
+CONTRACT_COST,6.0,cost,preference,Cost per finger pressing one fret below its home fret (one fret of contraction is allowed).,hand_model.py
+FORBID_COST,100.0,cost per fret,hard rule,"Cost per fret of violation of a hard rule (2 or more frets of contraction, stretch beyond the table, index off its own fret). A large finite value, so a path always exists; violations are counted separately.",hand_model.py
+HP_SHIFT_COST,250.0,cost,hard rule,Hammer-on or pull-off pair that would need a hand shift between its two notes.,hand_model.py
+STRETCH_COST_HIGH,0.5,cost,preference,Stretch of +1 fret at high positions (hand position >= HIGH_FRET).,hand_model.py
+PINKY_STRETCH_COST,6.0,cost,preference,Pinky stretch of +1 fret at low positions (hand position < HIGH_FRET).,hand_model.py
+PINKY_SPAN_SOFT_MM,102.0,mm,preference,Pinky tip may be this far from the index tip (measured at 70% of the fret space) and still count as the soft pinky stretch.,hand_model.py
+PINKY_SPAN_MAX_FRETS,5,frets,preference,The pinky stretch also must not exceed this many frets from the index.,hand_model.py
+RP_MAX_FRETS,1,frets,hard rule (v16.9),Ring and pinky pressed together must be at most this many frets apart (+1 when both are at RP_HIGH_FRET or higher).,hand_model.py
+RP_HIGH_FRET,12,fret,hard rule (v16.9),See RP_MAX_FRETS.,hand_model.py
+SHIFT_EVENT,0.8,cost,preference,"Cost of one hand shift, whatever its size.",hand_model.py
+SHIFT_PER_FRET,0.2,cost per fret,preference,Added cost per fret shifted.,hand_model.py
+DP_V_SOFT,0.8,m/s,preference (v16.9),"Hand-shift speed above which the speed cost starts, used in the finger search. (hand_model.V_SOFT = 0.6 is used when the 3D targets are built.)",dp_solver.py
+V_HARD,1.5,m/s,hard rule,Hand-shift speed above which a shift is counted as not possible.,hand_model.py
+SPEED_W,4.0,cost,preference,Weight of the speed term (grows with speed squared).,hand_model.py
+SPEED_BASE,0.3,cost,preference,Continuous cost proportional to speed squared: a slow shift is cheaper than a fast one in a short time.,hand_model.py
+MIN_DT,0.02,s,numerical,Smallest time gap used when computing shift speed.,"hand_model.py, dp_solver.py"
+SAME_FRET_OTHER_FINGER,1.0,cost,preference,Changing finger between notes on the same fret on different strings.,dp_solver.py
+FINGER_COST,"{1:0, 2:0, 3:0, 4:0}",cost per note,preference,Per-finger bias; all zero (no finger favoured).,dp_solver.py
+WIN_SETS,"{2,4} and {3,4}",fingers,preference,Three notes within WIN_GAP played only with middle+pinky or ring+pinky (index unused) are penalised.,dp_solver.py
+WIN_COST,1.0,cost,preference,Cost for each such three-note window.,dp_solver.py
+WIN_GAP,1.0,s,preference,A gap longer than this closes the three-note window (the hand has rested).,dp_solver.py
+PINKY_SLOW_COST,0.6,cost,preference,Cost of using the pinky when the passage is not fast.,dp_solver.py
+PINKY_IOI_LO,0.2,s,preference,Neighbouring notes this close or closer count as fast (no extra pinky cost).,dp_solver.py
+PINKY_IOI_HI,0.4,s,preference,Neighbouring notes this far apart or more count as slow (full pinky cost).,dp_solver.py
+VIB_MIN_DUR,0.5,s,preference,"Vibrato shorter than this is not shown in the pose, so no vibrato finger cost.",dp_solver.py
+VIB_FINGER_COST,"{1:0.04, 2:0.02, 3:0.0, 4:3.0}",cost,preference,Finger cost on a vibrato note: ring < middle < index by a tie-break amount; the pinky is expensive.,dp_solver.py
+PHRASE_INDEX_COST,0.5,cost,preference,First note of a phrase not played with the index finger.,dp_solver.py
+PHRASE_REST_BEATS,1.0,quarter notes,preference,A rest of at least this length makes the next note a phrase start.,dp_solver.py
+PHRASE_DEFAULT_BEAT_SEC,0.5,s,preference,Beat length used when a note has no tempo (120 bpm).,dp_solver.py
+BEND_SWAP_COST,-0.5,cost,preference (v16.9),Negative = bonus: changing finger on the same string and fret when the next note is a bend.,dp_solver.py
+SAME_FRET_WIN_COST,0.5,cost,preference (v16.9),Same string and fret as two notes earlier but a different finger (another note in between).,dp_solver.py
+STRETCH_NODE_COST,0.0,cost,preference,Cost of the forced middle-finger stretch + pinky state; not penalised.,dp_solver.py

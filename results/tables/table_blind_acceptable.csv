@@ -1,0 +1,4 @@
+measure,n,count,%,lo,hi
+Exact match with the annotator's finger,1000,771,77.1,72.7,81.3
+Exact + v16.9 finger judged playable (lower bound),1000,834,83.4,79.7,86.8
+"Exact + v16.9 finger judged playable (upper bound, skipped items counted playable)",1000,835,83.5,79.8,86.9
